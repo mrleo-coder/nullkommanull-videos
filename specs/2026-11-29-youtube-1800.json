@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["SONNTAGSKRIMI! 🔍", "FINDEST DU DEN", "TIPPFEHLER?"],
+  "levels": [
+    {"word": "Alibi", "odd": "Alibie", "at": 17},
+    {"word": "Kommissar", "odd": "Komissar", "at": 4},
+    {"word": "Zeuge", "odd": "Zeuke", "at": 31}
+  ],
+  "cta": "Wie schnell warst du, Kommissar? 💬",
+  "yt_title": "Sonntagskrimi-Rätsel: Findest du den Tippfehler? 🔍 #shorts",
+  "yt_description": "Sonntagabend ist Krimizeit! Drei Levels: Findest du das falsch geschriebene Wort, bevor die Zeit abläuft? Schreib dein Ergebnis in die Kommentare.\n\n#rätsel #findedenfehler #krimi #sonntag #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Krimi", "Sonntagskrimi", "Challenge", "Rechtschreibung", "Shorts", "NullKommaNull"]
+}

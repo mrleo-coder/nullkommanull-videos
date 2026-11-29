@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["MORGEN IST CYBER MONDAY 🛒", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Angebot", "odd": "Angebott", "at": 9},
+    {"word": "Gutschein", "odd": "Gutschien", "at": 26},
+    {"word": "Warenkorb", "odd": "Warenkrob", "at": 14}
+  ],
+  "cta": "Wie viele hast du gefunden? 💬",
+  "tiktok_caption": "Shopping-Deutsch-Quiz 🛒 Morgen ist Cyber Monday – findest du das falsche Wort? Angebot, Gutschein, Warenkorb – schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #cybermonday #quiz"
+}

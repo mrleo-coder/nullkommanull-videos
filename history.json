@@ -102,5 +102,39 @@
     "format": "story",
     "topic": "Kofi und der Adventskranz (A2–B1)",
     "hook": "Mini-Story Adventskranz"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Geschichte Adventskalender (1900 München, Gerhard Lang, 1926 Schokolade)",
+    "hook": "Der erste Adventskalender hatte keine Türchen",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Krimiwörter (Alibi, Kommissar, Zeuge)",
+    "hook": "Sonntagskrimi! Findest du den Tippfehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Amira und das Glatteis (A2–B1)",
+    "hook": "Mini-Story Glatteis"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Shopping-Wörter (Angebot, Gutschein, Warenkorb) – Cyber Monday",
+    "hook": "Morgen ist Cyber Monday – welches Wort ist falsch?"
   }
 ]
