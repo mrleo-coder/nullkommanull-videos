@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "BALD IST NIKOLAUS 🎅",
+    "WELCHES WORT",
+    "IST FALSCH?"
+  ],
+  "levels": [
+    {
+      "word": "Mandarine",
+      "odd": "Mandrine",
+      "at": 3
+    },
+    {
+      "word": "Stiefel",
+      "odd": "Stiefl",
+      "at": 20
+    },
+    {
+      "word": "Nikolaus",
+      "odd": "Nikolauss",
+      "at": 30
+    }
+  ],
+  "cta": "Wie viele hast du gefunden? 💬",
+  "tiktok_caption": "Nikolaus-Quiz 🎅 Am 6. Dezember stellen Kinder in Deutschland ihre Stiefel vor die Tür. Findest du das falsche Wort? Mandarine, Stiefel, Nikolaus – schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #nikolaus #quiz"
+}

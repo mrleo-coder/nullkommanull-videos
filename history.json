@@ -136,5 +136,39 @@
     "format": "fehler",
     "topic": "Shopping-Wörter (Angebot, Gutschein, Warenkorb) – Cyber Monday",
     "hook": "Morgen ist Cyber Monday – welches Wort ist falsch?"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Bahn-Fahrplan 2027 ab 13.12. (Sprinter Hamburg–München, Frecciarossa Rom, Baustelle Berlin–Hannover)",
+    "hook": "Neuer Bahn-Fahrplan: Das ändert sich",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Jugendwörter 2026 (Peak, Crashout, Ragebait)",
+    "hook": "Nur für Gen Z? Findest du den Tippfehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Nikolaus-Wörter (Mandarine, Stiefel, Nikolaus)",
+    "hook": "Bald ist Nikolaus – welches Wort ist falsch?"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Oma und das Jugendwort Ragebait (A2–B1)",
+    "hook": "Mini-Story Jugendwort"
   }
 ]

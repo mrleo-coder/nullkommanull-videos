@@ -1,0 +1,44 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Neuer Bahn-Fahrplan: Das ändert sich",
+  "badge": "AB 13. DEZEMBER",
+  "outroTitle": "KURZ GEMERKT",
+  "sentences": [
+    "In knapp zwei Wochen bekommt die Bahn einen *neuen Fahrplan*.",
+    "Ab dem *13. Dezember* gilt der Fahrplan 2027.",
+    "Neu ist ein *ICE-Sprinter* von Hamburg nach München – dreimal täglich pro Richtung.",
+    "Er hält nur in Hannover und Nürnberg und braucht *5 Stunden 20 Minuten*.",
+    "Zwischen Berlin und Stuttgart fährt der Sprinter dann *dreimal* statt einmal am Tag.",
+    "Ab Sommer 2027 soll ein *Frecciarossa* direkt von München nach *Rom* fahren.",
+    "Laut Bahn bleiben die Preise im Fernverkehr erst einmal *stabil*.",
+    "Aber Achtung: Berlin–Hannover dauert wegen einer Baustelle rund *80 Minuten länger*."
+  ],
+  "vocab": [
+    {
+      "de": "Hamburg–München",
+      "hint": "Sprinter: 5 Std. 20 Min."
+    },
+    {
+      "de": "München–Rom",
+      "hint": "Frecciarossa ab Sommer 2027"
+    },
+    {
+      "de": "Berlin–Hannover",
+      "hint": "Baustelle: ca. 80 Min. länger"
+    }
+  ],
+  "question": "Fährst du lieber Zug oder Auto?",
+  "yt_title": "Neuer Bahn-Fahrplan ab 13. Dezember: Das ändert sich 🚄 #shorts",
+  "yt_description": "Am 13. Dezember startet der Bahn-Fahrplan 2027: neuer ICE-Sprinter Hamburg–München, mehr Sprinter Berlin–Stuttgart, ab Sommer 2027 Frecciarossa nach Rom – und eine Baustelle, die Berlin–Hannover verlängert.\n\nQuellen: Deutsche Bahn, Pressemitteilung „Fahrplan 2027“ (13.10.2026); ZDFheute/dpa (13.10.2026).\n\n#deutschebahn #fahrplanwechsel #bahn #wusstestdu #shorts",
+  "yt_tags": [
+    "Deutsche Bahn",
+    "Fahrplanwechsel",
+    "Fahrplan 2027",
+    "ICE Sprinter",
+    "Bahn",
+    "Wusstest du",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}
