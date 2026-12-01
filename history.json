@@ -170,5 +170,39 @@
     "format": "story",
     "topic": "Oma und das Jugendwort Ragebait (A2–B1)",
     "hook": "Mini-Story Jugendwort"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Das ändert sich im Dezember (Google Fotos 30 Tage, Weihnachtspost 21.12., ARD-Sender, Tankrabatt-Ende, Deutschlandticket 66,80 €)",
+    "hook": "Dezember: Das ändert sich jetzt",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "DFB-Pokal-Achtelfinale Hertha–Bayern (Pokal, Halbzeit, Achtelfinale)",
+    "hook": "Heute Pokalabend – wo versteckt sich der Fehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Mina und das Weihnachtspaket (A2–B1)",
+    "hook": "Mini-Story Weihnachtspaket"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Monatsnamen (Dezember, Januar, Februar)",
+    "hook": "Heute ist Dezember – welches Wort ist falsch?"
   }
 ]

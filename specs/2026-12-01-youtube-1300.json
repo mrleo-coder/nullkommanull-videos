@@ -1,0 +1,25 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Dezember: Das ändert sich jetzt",
+  "badge": "AB HEUTE: DEZEMBER",
+  "outroTitle": "KURZ GEMERKT",
+  "sentences": [
+    "Heute ist der *1. Dezember* – und dieser Monat bringt einige Änderungen.",
+    "Ab dem *5. Dezember* bleiben gelöschte Bilder bei Google Fotos nur noch *30 statt 60 Tage* im Papierkorb.",
+    "Weihnachtspost innerhalb Deutschlands: Bei DHL, DPD und GLS ist der *21. Dezember* der letzte Abgabetag.",
+    "Am selben Tag ist *Wintersonnenwende* – der kürzeste Tag des Jahres.",
+    "Zum Jahresende sollen die ARD-Sender *tagesschau24*, *ONE* und *ARD alpha* eingestellt werden.",
+    "Am *31. Dezember* endet außerdem der *Tankrabatt*.",
+    "Und das Deutschlandticket kostet ab Januar *66,80 Euro* statt 63 Euro im Monat."
+  ],
+  "vocab": [
+    {"de": "5. Dezember", "hint": "Google Fotos: Papierkorb nur 30 Tage"},
+    {"de": "21. Dezember", "hint": "letzter Tag für Weihnachtspost"},
+    {"de": "1. Januar", "hint": "Deutschlandticket: 66,80 €"}
+  ],
+  "question": "Welche Änderung betrifft dich am meisten?",
+  "yt_title": "Dezember 2026: Das ändert sich jetzt 📅 #shorts",
+  "yt_description": "Neuer Monat, neue Regeln: Google Fotos verkürzt die Papierkorb-Frist, der 21. Dezember ist Stichtag für Weihnachtspost, drei ARD-Sender verschwinden zum Jahresende, der Tankrabatt endet und das Deutschlandticket wird teurer.\n\nQuellen: TECHBOOK „Neue Regeln im Dezember“ (30.11.2026); inFranken.de „Das ändert sich im Dezember 2026“; bahn.de FAQ Deutschlandticket Preisanpassung.\n\n#dezember #neueregeln #wusstestdu #deutschland #shorts",
+  "yt_tags": ["Dezember 2026", "Das ändert sich", "Neue Regeln", "Google Fotos", "Weihnachtspost", "Deutschlandticket", "Wusstest du", "Shorts", "NullKommaNull"]
+}

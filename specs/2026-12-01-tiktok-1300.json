@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Mina und das Weihnachtspaket",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Mina wohnt in Leipzig, ihre Schwester wohnt in Hamburg.",
+    "Heute ist der 1. Dezember. Mina möchte ihrer Schwester ein *Paket* schicken.",
+    "Sie packt Kekse, warme Socken und eine *Karte* in den Karton.",
+    "Auf der Post fragt sie: „Bis wann muss ich Weihnachtspakete *abgeben*?“",
+    "Die Frau am *Schalter* lacht: „In Deutschland bis zum 21. Dezember. Sie sind sehr früh!“",
+    "Mina *bezahlt* und geht zufrieden nach Hause.",
+    "Drei Tage später ruft die Schwester an: „Das Paket ist da! Darf ich es schon öffnen?“",
+    "Mina sagt: „Nein! Du musst bis Heiligabend *warten*.“"
+  ],
+  "vocab": [
+    {"de": "abgeben", "hint": "etwas zur Post bringen"},
+    {"de": "der Schalter", "hint": "Platz, wo man bedient wird"},
+    {"de": "warten", "hint": "Zeit vergehen lassen"}
+  ],
+  "question": "Schickst du dieses Jahr ein Paket?",
+  "tiktok_caption": "Mini-Story A2–B1: Mina und das Weihnachtspaket 📦🎄 Weihnachtspost in Deutschland: Letzter Abgabetag ist der 21. Dezember! Lies mit und lerne 3 neue Wörter. #deutschlernen #learngerman #deutsch #weihnachten #a2 #b1"
+}

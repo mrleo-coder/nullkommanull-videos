@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["HEUTE IST DEZEMBER ❄️", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Dezember", "odd": "Dezemper", "at": 14},
+    {"word": "Januar", "odd": "Janaur", "at": 3},
+    {"word": "Februar", "odd": "Feburar", "at": 29}
+  ],
+  "cta": "Was ist dein Lieblingsmonat? 💬",
+  "tiktok_caption": "Monats-Quiz ❄️ Heute beginnt der Dezember! Findest du das falsch geschriebene Wort? Dezember, Januar, Februar – schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #monate #quiz"
+}

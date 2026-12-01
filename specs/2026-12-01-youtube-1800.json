@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["HEUTE POKALABEND ⚽", "WO VERSTECKT SICH", "DER FEHLER?"],
+  "levels": [
+    {"word": "Pokal", "odd": "Pokla", "at": 9},
+    {"word": "Halbzeit", "odd": "Halbziet", "at": 22},
+    {"word": "Achtelfinale", "odd": "Achtelfiale", "at": 34}
+  ],
+  "cta": "Wer gewinnt: Hertha oder Bayern? 💬",
+  "yt_title": "Pokal-Rätsel: Wo versteckt sich der Fehler? ⚽ #shorts",
+  "yt_description": "Heute Abend DFB-Pokal-Achtelfinale: Zweitliga-Spitzenreiter Hertha BSC beim Titelverteidiger FC Bayern München (20:45 Uhr). Findest du vorher in drei Levels das falsch geschriebene Wort? Schreib dein Ergebnis und deinen Tipp in die Kommentare.\n\nQuellen: news.de/dpa „Nachrichten am 1. Dezember 2026“; fcbayern.com „Der Gegner des FC Bayern im DFB-Pokal-Achtelfinale 2026/27“.\n\n#dfbpokal #rätsel #findedenfehler #fußball #shorts",
+  "yt_tags": ["DFB-Pokal", "Achtelfinale", "Hertha BSC", "FC Bayern", "Rätsel", "Finde den Fehler", "Fußball", "Shorts", "NullKommaNull"]
+}
