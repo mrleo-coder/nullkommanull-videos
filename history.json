@@ -204,5 +204,39 @@
     "format": "fehler",
     "topic": "Monatsnamen (Dezember, Januar, Februar)",
     "hook": "Heute ist Dezember – welches Wort ist falsch?"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Barbarazweige zum Barbaratag 4.12. (Legende, Kältereiz/Tiefkühlfach, Glück)",
+    "hook": "Dieser Zweig blüht an Weihnachten",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Spielzeug-Wörter (Puzzle, Kuscheltier, Spielzeug) – PK Spielwarenbranche Nürnberg",
+    "hook": "Wunschzettel-Zeit! Findest du den Tippfehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Erkältungswörter (Husten, Schnupfen, Fieber)",
+    "hook": "Erkältungszeit – welches Wort ist falsch?"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Ana und die Barbarazweige (A2–B1)",
+    "hook": "Mini-Story Barbarazweige"
   }
 ]

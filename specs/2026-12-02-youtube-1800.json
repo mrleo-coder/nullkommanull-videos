@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["WUNSCHZETTEL-ZEIT 🧸", "FINDEST DU DEN", "TIPPFEHLER?"],
+  "levels": [
+    {"word": "Puzzle", "odd": "Puzzel", "at": 6},
+    {"word": "Kuscheltier", "odd": "Kuscheltir", "at": 25},
+    {"word": "Spielzeug", "odd": "Spielzueg", "at": 38}
+  ],
+  "cta": "Was stand früher auf deinem Wunschzettel? 💬",
+  "yt_title": "Spielzeug-Rätsel: Findest du den Tippfehler? 🧸 #shorts",
+  "yt_description": "Heute zieht die Spielwarenbranche in Nürnberg Bilanz – und überall werden Wunschzettel geschrieben. Findest du in drei Levels das falsch geschriebene Wort? Schreib dein Ergebnis in die Kommentare.\n\nQuelle: ARIVA.DE/dpa-AFX „Tagesvorschau: Termine am 2. Dezember 2026“ (Pressekonferenz der Spielwarenbranche, Nürnberg).\n\n#rätsel #findedenfehler #spielzeug #weihnachten #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Tippfehler", "Spielzeug", "Wunschzettel", "Weihnachten", "Nur 1 Prozent", "Shorts", "NullKommaNull"]
+}

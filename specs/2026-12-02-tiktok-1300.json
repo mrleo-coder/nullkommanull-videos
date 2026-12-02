@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["ERKÄLTUNGSZEIT 🤧", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Husten", "odd": "Hutsen", "at": 10},
+    {"word": "Schnupfen", "odd": "Schnupfne", "at": 1},
+    {"word": "Fieber", "odd": "Feiber", "at": 31}
+  ],
+  "cta": "Was hilft dir bei Erkältung? 💬",
+  "tiktok_caption": "Erkältungs-Quiz 🤧 Grippe und Erkältungen nehmen gerade zu – lern die wichtigsten Wörter: Husten, Schnupfen, Fieber. Findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #erkältung #quiz"
+}
