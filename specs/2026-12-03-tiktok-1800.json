@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["DIE ERSTE SMS: 1992 📱", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Nachricht", "odd": "Nachricth", "at": 14},
+    {"word": "Akku", "odd": "Aku", "at": 3},
+    {"word": "Handy", "odd": "Hendy", "at": 29}
+  ],
+  "cta": "Wie viele Nachrichten schreibst du am Tag? 💬",
+  "tiktok_caption": "Handy-Quiz 📱 Heute vor 34 Jahren (3.12.1992) wurde die erste SMS verschickt: „Merry Christmas“. Lern die Wörter Nachricht, Akku und Handy – findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #handy #quiz"
+}

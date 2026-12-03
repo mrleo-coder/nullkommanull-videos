@@ -238,5 +238,39 @@
     "format": "story",
     "topic": "Ana und die Barbarazweige (A2–B1)",
     "hook": "Mini-Story Barbarazweige"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Erste SMS der Welt (3.12.1992, Merry Christmas, Papworth, Computer, 160 Zeichen)",
+    "hook": "Die erste SMS hatte nur 2 Wörter",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Frostwörter (Eiszapfen, Raureif, Eisregen) – Frost zum 2. Advent",
+    "hook": "Frost-Alarm! Findest du den Tippfehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Malik und der Nikolausstiefel (A2–B1)",
+    "hook": "Mini-Story Nikolausstiefel"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Handy-Wörter (Nachricht, Akku, Handy) – 34 Jahre SMS",
+    "hook": "Die erste SMS: 1992 – welches Wort ist falsch?"
   }
 ]

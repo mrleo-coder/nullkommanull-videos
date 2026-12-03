@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["FROST-ALARM ❄️", "FINDEST DU DEN", "TIPPFEHLER?"],
+  "levels": [
+    {"word": "Eiszapfen", "odd": "Eizapfen", "at": 9},
+    {"word": "Raureif", "odd": "Rauheif", "at": 22},
+    {"word": "Eisregen", "odd": "Eisregne", "at": 35}
+  ],
+  "cta": "Wie kalt ist es gerade bei dir? 💬",
+  "yt_title": "Frost-Rätsel: Findest du den Tippfehler? ❄️ #shorts",
+  "yt_description": "Bis zu minus 10 Grad, Nebel und Glätte: Der Frost kommt zum 2. Advent zurück. Passend dazu: Findest du in drei Levels das falsch geschriebene Winterwort? Schreib dein Ergebnis in die Kommentare.\n\nQuelle: daswetter.com „Eiskalter 2. Advent: Der Frost schlägt zurück“ (2.12.2026).\n\n#rätsel #findedenfehler #winter #frost #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Tippfehler", "Winter", "Frost", "Schnee", "Nur 1 Prozent", "Shorts", "NullKommaNull"]
+}
