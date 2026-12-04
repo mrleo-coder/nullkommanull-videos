@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Sofia und das Wichteln",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Sofia arbeitet seit drei Monaten in einem Büro in Hamburg.",
+    "Im Dezember sagt ihre Chefin: „Dieses Jahr *wichteln* wir wieder!“",
+    "Sofia versteht nichts. Ihr Kollege Jonas erklärt: „Jeder *zieht ein Los* mit einem Namen.“",
+    "„Für diese Person kaufst du ein kleines Geschenk. Aber es ist *geheim*!“",
+    "Sofia zieht ein Los. Darauf steht: Jonas. Sie muss *grinsen*.",
+    "Sie kauft ihm einen Becher mit dem Satz: „Erst Kaffee, dann reden.“",
+    "Am Freitag auf der *Weihnachtsfeier* öffnet Jonas sein Geschenk und lacht laut.",
+    "„Wer war das?“, fragt er. Sofia sagt nur: „Das *verrate* ich nicht!“"
+  ],
+  "vocab": [
+    {"de": "wichteln", "hint": "geheim kleine Geschenke tauschen"},
+    {"de": "ein Los ziehen", "hint": "einen Zettel zufällig nehmen"},
+    {"de": "verraten", "hint": "ein Geheimnis erzählen"}
+  ],
+  "question": "Wichtelt ihr auch bei der Arbeit oder in der Schule?",
+  "tiktok_caption": "Mini-Story A2–B1: Sofia und das Wichteln 🎁 Jetzt ist Weihnachtsfeier-Zeit – und in vielen Büros wird gewichtelt. Lies mit und lerne 3 neue Wörter: wichteln, ein Los ziehen, verraten. #deutschlernen #learngerman #deutsch #wichteln #a2 #b1"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["FREITAGSSPIEL ⚽", "FINDEST DU DEN", "TIPPFEHLER?"],
+  "levels": [
+    {"word": "Heimsieg", "odd": "Heimsig", "at": 6},
+    {"word": "Flutlicht", "odd": "Flutlihct", "at": 21},
+    {"word": "Aufsteiger", "odd": "Aufstieger", "at": 34}
+  ],
+  "cta": "Wer gewinnt heute Abend: Bayern oder Paderborn? 💬",
+  "yt_title": "Freitagsspiel-Rätsel: Findest du den Tippfehler? ⚽ #shorts",
+  "yt_description": "Heute um 20:30 Uhr eröffnen der FC Bayern und Aufsteiger SC Paderborn den 12. Bundesliga-Spieltag – Paderborn kommt mit einem 8:1 gegen Schalke im Rücken. Passend dazu: Findest du in drei Levels das falsch geschriebene Fußballwort? Schreib dein Ergebnis in die Kommentare.\n\nQuellen: news.de „Nachrichten am 4. Dezember 2026“; ZDFheute „Schalke geht in Paderborn unter“.\n\n#rätsel #findedenfehler #bundesliga #fußball #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Tippfehler", "Bundesliga", "Fußball", "Bayern", "Paderborn", "Nur 1 Prozent", "Shorts", "NullKommaNull"]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["NEUE STROMAUTOBAHN ⚡", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Steckdose", "odd": "Stekdose", "at": 10},
+    {"word": "Ladekabel", "odd": "Ladekabl", "at": 27},
+    {"word": "Glühbirne", "odd": "Glübirne", "at": 1}
+  ],
+  "cta": "Wie viele Ladekabel hast du zu Hause? 🔌",
+  "tiktok_caption": "Strom-Quiz ⚡ Heute geht Ultranet in Betrieb – Deutschlands erste Nord-Süd-Stromautobahn (340 km). Lern die Wörter Steckdose, Ladekabel und Glühbirne – findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz"
+}

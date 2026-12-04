@@ -1,0 +1,26 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Deutschlands erste Stromautobahn",
+  "badge": "HEUTE IN DEUTSCHLAND",
+  "outroTitle": "ULTRANET",
+  "sentences": [
+    "Heute geht in Meerbusch bei Düsseldorf Deutschlands *erste Nord-Süd-Stromautobahn* in Betrieb: *Ultranet*.",
+    "Sie ist rund *340 Kilometer* lang und führt von Nordrhein-Westfalen bis nach *Philippsburg* in Baden-Württemberg.",
+    "Ihr Job: *Windstrom* aus dem Norden in den Süden bringen.",
+    "Das Besondere: Hier fließt *Gleichstrom* – an denselben Masten wie normaler *Wechselstrom*.",
+    "Das ist eine Premiere in Deutschland. Die Betreiber nennen das eine *Hybridleitung*.",
+    "Deshalb mussten kaum neue Trassen gebaut werden: Viele *alte Masten* werden einfach weiter genutzt.",
+    "Die Leitung schafft rund *2000 Megawatt*.",
+    "Und sie ist nur die erste von *vier* großen Gleichstrom-Leitungen. Die anderen sind noch im Bau – und laufen größtenteils *unter der Erde*."
+  ],
+  "vocab": [
+    {"de": "340 km", "hint": "von NRW nach Baden-Württemberg"},
+    {"de": "Hybridleitung", "hint": "Gleich- und Wechselstrom am selben Mast"},
+    {"de": "2000 MW", "hint": "Leistung von Ultranet"}
+  ],
+  "question": "Hättest du gedacht, dass dein Strom so weit reist?",
+  "yt_title": "Deutschlands erste Stromautobahn geht heute ans Netz ⚡ #shorts",
+  "yt_description": "Ultranet geht am 4. Dezember 2026 in Meerbusch in Betrieb: 340 Kilometer Gleichstrom von NRW bis Philippsburg in Baden-Württemberg – und das an denselben Masten wie normaler Wechselstrom. Die erste von vier großen Nord-Süd-Stromautobahnen.\n\nQuellen: Stuttgarter Zeitung/dpa „Erste Nord-Süd-Stromautobahn Ultranet geht in Betrieb“ (4.12.2026); Amprion, Projektseite Ultranet.\n\n#ultranet #strom #energiewende #wusstestdu #shorts",
+  "yt_tags": ["Ultranet", "Stromautobahn", "Strom", "Energiewende", "Gleichstrom", "Windstrom", "Meerbusch", "Wusstest du", "Fakten", "Shorts", "NullKommaNull"]
+}

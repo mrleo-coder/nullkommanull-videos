@@ -272,5 +272,39 @@
     "format": "fehler",
     "topic": "Handy-Wörter (Nachricht, Akku, Handy) – 34 Jahre SMS",
     "hook": "Die erste SMS: 1992 – welches Wort ist falsch?"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Ultranet: erste Nord-Süd-Stromautobahn geht in Betrieb (340 km, Hybridleitung, 2000 MW)",
+    "hook": "Deutschlands erste Stromautobahn geht heute ans Netz",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Freitagsspiel Bayern–Paderborn (Heimsieg, Flutlicht, Aufsteiger)",
+    "hook": "Freitagsspiel! Findest du den Tippfehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Strom-Wörter (Steckdose, Ladekabel, Glühbirne) – Ultranet",
+    "hook": "Neue Stromautobahn – welches Wort ist falsch?"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Sofia und das Wichteln (A2–B1)",
+    "hook": "Mini-Story Wichteln"
   }
 ]
