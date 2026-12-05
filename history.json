@@ -306,5 +306,39 @@
     "format": "story",
     "topic": "Sofia und das Wichteln (A2–B1)",
     "hook": "Mini-Story Wichteln"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Nikolaus-Bauernregeln & Kalenderreform 1582 (Lostag, 16.12. nach altem Kalender, DWD-Prognose)",
+    "hook": "Nikolaus war früher 10 Tage später",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Wetten, dass..? mit Kaulitz aus Halle (Wettkönig, Saalwette, Außenwette)",
+    "hook": "Heute: Wetten, dass..? Findest du den Tippfehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Lena und die Bauernregel (A2–B1)",
+    "hook": "Mini-Story Bauernregel"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Fernseh-Wörter (Sendung, Zuschauer, Fernseher) – Wetten, dass..?",
+    "hook": "Samstagabend-TV – welches Wort ist falsch?"
   }
 ]

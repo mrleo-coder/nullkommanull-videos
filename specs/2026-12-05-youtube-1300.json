@@ -1,0 +1,26 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Nikolaus war früher 10 Tage später",
+  "badge": "MORGEN IST NIKOLAUS",
+  "outroTitle": "NIKOLAUS-FAKTEN",
+  "sentences": [
+    "Morgen ist Nikolaus – und dieses Jahr fällt er sogar auf den *zweiten Advent*.",
+    "Für Bauern war der Nikolaustag früher ein *Lostag*: Das Wetter an diesem Tag sollte den Winter verraten.",
+    "Eine alte Regel sagt: *„Regnet’s an Sankt Nikolaus, wird der Winter streng und graus.“*",
+    "Und: *„Trockener Nikolaus, milder Winter rund um’s Haus.“*",
+    "Aber jetzt kommt der Haken: *1582* wurde unser Kalender reformiert.",
+    "Nach dem *alten Kalender* wäre Nikolaus eigentlich erst am *16. Dezember*.",
+    "Und Meteorologen sagen: Ein *einzelner Tag* taugt sowieso nicht für eine Winterprognose.",
+    "Für morgen erwartet der Wetterdienst *minus 2 bis plus 5 Grad* – kaum Schnee, aber im Norden teils *Glätte*."
+  ],
+  "vocab": [
+    {"de": "Lostag", "hint": "Tag, der das Wetter vorhersagen soll"},
+    {"de": "1582", "hint": "Gregorianische Kalenderreform"},
+    {"de": "16. Dezember", "hint": "Nikolaus nach altem Kalender"}
+  ],
+  "question": "Glaubst du an Bauernregeln? Wie wird dein Winter?",
+  "yt_title": "Nikolaus war eigentlich 10 Tage später 🎅 #shorts",
+  "yt_description": "Morgen, am 6. Dezember 2026, ist Nikolaus – und zugleich 2. Advent. Was sagen die alten Bauernregeln zum Nikolaustag, und warum stimmen sie seit der Kalenderreform von 1582 nicht mehr so richtig? Plus: die Wetteraussichten laut DWD.\n\nQuelle: Berliner Kurier „Nikolaus-Bauernregel: Was Regen am 6. Dezember über den Winter 2026/27 sagt“ (4.12.2026, mit Angaben von DWD und daswetter.com).\n\n#nikolaus #bauernregel #wetter #wusstestdu #shorts",
+  "yt_tags": ["Nikolaus", "Nikolaustag", "Bauernregel", "2. Advent", "Wetter", "Winter", "Kalenderreform", "Wusstest du", "Fakten", "Shorts", "NullKommaNull"]
+}

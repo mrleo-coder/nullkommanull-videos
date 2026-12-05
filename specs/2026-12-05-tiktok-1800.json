@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["SAMSTAGABEND-TV 📺", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Sendung", "odd": "Sentung", "at": 22},
+    {"word": "Zuschauer", "odd": "Zuschaur", "at": 7},
+    {"word": "Fernseher", "odd": "Fernsehr", "at": 36}
+  ],
+  "cta": "Was schaust du heute Abend? 📺",
+  "tiktok_caption": "TV-Quiz 📺 Heute Abend läuft „Wetten, dass..?“ live aus Halle – Zeit für Fernseh-Wörter! Lern die Sendung, der Zuschauer, der Fernseher – findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz"
+}

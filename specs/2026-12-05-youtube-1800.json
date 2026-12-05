@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["HEUTE: WETTEN, DASS..? 📺", "FINDEST DU DEN", "TIPPFEHLER?"],
+  "levels": [
+    {"word": "Wettkönig", "odd": "Wettkönnig", "at": 13},
+    {"word": "Saalwette", "odd": "Saalwete", "at": 30},
+    {"word": "Außenwette", "odd": "Außenwete", "at": 3}
+  ],
+  "cta": "Welche Wette schaffst du NICHT? 💬",
+  "yt_title": "Wetten, dass du den Tippfehler nicht findest? 📺 #shorts",
+  "yt_description": "Heute um 20:15 Uhr läuft „Wetten, dass..?“ live aus der Messe Halle (Saale) – zum ersten Mal moderiert von Bill und Tom Kaulitz. Bei der Saalwette sollen 25 Menschen in die Halle kommen, die am 1. September 1989 geboren sind – am selben Tag wie die Zwillinge. Passend dazu: Findest du in drei Levels das falsch geschriebene Wort? Schreib dein Ergebnis in die Kommentare.\n\nQuellen: ZDF-Presseportal, Pressemappe „Wetten, dass..?“ 2026; Ruhr Nachrichten „Wetten, dass..? 2026: Alle Gäste, Wetten und Auftritte im Überblick“ (4.12.2026).\n\n#wettendass #rätsel #findedenfehler #samstagabend #shorts",
+  "yt_tags": ["Wetten dass", "Wetten, dass..?", "Rätsel", "Finde den Fehler", "Tippfehler", "Samstagabend", "ZDF", "Halle", "Nur 1 Prozent", "Shorts", "NullKommaNull"]
+}

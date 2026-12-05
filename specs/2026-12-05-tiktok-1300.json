@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Lena und die Bauernregel",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Lena besucht am Wochenende ihren Opa auf dem Land.",
+    "Am Samstagabend schaut Opa aus dem Fenster und sagt: „Morgen ist Nikolaus. Hoffentlich *regnet* es nicht!“",
+    "Lena fragt: „Warum? Regen ist doch *egal*.“",
+    "Opa lacht und sagt eine alte *Bauernregel*: „Regnet’s an Sankt Nikolaus, wird der Winter streng und graus.“",
+    "„Das heißt: Dann wird der Winter sehr kalt“, *erklärt* er.",
+    "Lena holt ihr Handy und schaut in die Wetter-App: *trocken*, aber kalt.",
+    "„Siehst du, Opa? Kein Regen – also ein *milder* Winter!“",
+    "Opa schüttelt den Kopf: „Warten wir’s ab. Meine Knie sind *zuverlässiger* als dein Handy.“"
+  ],
+  "vocab": [
+    {"de": "die Bauernregel", "hint": "alter Spruch übers Wetter"},
+    {"de": "mild", "hint": "nicht sehr kalt"},
+    {"de": "zuverlässig", "hint": "man kann sich darauf verlassen"}
+  ],
+  "question": "Kennst du eine Wetter-Regel aus deinem Land?",
+  "tiktok_caption": "Mini-Story A2–B1: Lena und die Bauernregel 🌧️❄️ Morgen ist Nikolaus – und eine alte Regel sagt: Regnet’s an Sankt Nikolaus, wird der Winter streng und graus. Lies mit und lerne: die Bauernregel, mild, zuverlässig. #deutschlernen #learngerman #deutsch #nikolaus #a2 #b1"
+}
