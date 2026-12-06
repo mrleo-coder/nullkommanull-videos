@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["BALD KOMMT DIE KÄLTE ❄️", "WELCHES WORT", "IST FALSCH?"],
+  "levels": [
+    {"word": "Schlitten", "odd": "Schliten", "at": 9},
+    {"word": "Schneeball", "odd": "Schneebal", "at": 31},
+    {"word": "Langlauf", "odd": "Lanklauf", "at": 20}
+  ],
+  "cta": "Welchen Wintersport magst du? ⛷️",
+  "tiktok_caption": "Winter-Quiz ❄️ Nächste Woche könnte es in Deutschland kälter werden – vielleicht sogar mit Schnee! Lern der Schlitten, der Schneeball, der Langlauf – findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #winter #quiz"
+}

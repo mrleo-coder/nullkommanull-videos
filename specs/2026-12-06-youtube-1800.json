@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["BIATHLON IN HOCHFILZEN 🎯", "FINDEST DU DEN", "TIPPFEHLER?"],
+  "levels": [
+    {"word": "Staffel", "odd": "Stafel", "at": 17},
+    {"word": "Strafrunde", "odd": "Strafrunte", "at": 4},
+    {"word": "Gewehr", "odd": "Gewer", "at": 26}
+  ],
+  "cta": "Wie viele Fehler hättest DU geschossen? 🎯",
+  "yt_title": "Nur Biathlon-Profis finden diesen Tippfehler 🎯 #shorts",
+  "yt_description": "Heute (6. Dezember 2026) endet der Biathlon-Weltcup in Hochfilzen mit den Staffeln der Damen (4 x 6 km) und Herren (4 x 7,5 km). Passend dazu: Findest du in drei Levels das falsch geschriebene Wort? Schreib dein Ergebnis in die Kommentare!\n\nQuelle: leinetal24 „Biathlon: Alle Termine und Ergebnisse zum Weltcup in Hochfilzen“ (Zeitplan 4.–6.12.2026).\n\n#biathlon #rätsel #findedenfehler #hochfilzen #shorts",
+  "yt_tags": ["Biathlon", "Hochfilzen", "Biathlon Weltcup", "Staffel", "Rätsel", "Finde den Fehler", "Tippfehler", "Nur 1 Prozent", "Wintersport", "Shorts", "NullKommaNull"]
+}

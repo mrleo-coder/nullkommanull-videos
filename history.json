@@ -1,344 +1,378 @@
 [
-  {
-    "date": "2026-11-25",
-    "channel": "test",
-    "format": "fehler",
-    "topic": "Brötchen/Fahrrad/Gemüse"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Weihnachtswörter (Glühwein, Schneemann, Plätzchen)",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Black Friday Fake-Rabatte",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Alltagswörter (Bahnhof, Fahrkarte, Rechnung)"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Der erste Tag beim Bäcker (A2)"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "5 Fakten Nürnberger Christkindlesmarkt (Eröffnung heute)",
-    "hook": "Heute öffnet er: 5 Fakten",
-    "yt_video_id": "j2S60oLcaOw"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Fußballwörter (Abseits, Elfmeter, Torwart)",
-    "hook": "Freitagsspiel! Findest du den Tippfehler?",
-    "yt_video_id": "f1Li9Fp0E5g"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Mein erster Weihnachtsmarkt (A2–B1)",
-    "hook": "Mini-Story Weihnachtsmarkt"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Winterkleidung (Mütze, Handschuh, Winterjacke)",
-    "hook": "Es wird kalt – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Geschichte Adventskranz (Wichern 1839, Wagenrad, 24 Kerzen) – 1. Advent morgen",
-    "hook": "Der erste Adventskranz war ein Wagenrad",
-    "yt_video_id": "1RQE7Pio5pk"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Plätzchen (Zimtstern, Spekulatius, Pfeffernuss)",
-    "hook": "Back-Samstag! Findest du den Tippfehler?",
-    "yt_video_id": "WlRmw2UjuNM"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Adventswörter (Kerze, Geschenk, Tannenbaum)",
-    "hook": "Morgen ist Advent – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Kofi und der Adventskranz (A2–B1)",
-    "hook": "Mini-Story Adventskranz"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Geschichte Adventskalender (1900 München, Gerhard Lang, 1926 Schokolade)",
-    "hook": "Der erste Adventskalender hatte keine Türchen",
-    "yt_video_id": "FIa9e50pHOw"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Krimiwörter (Alibi, Kommissar, Zeuge)",
-    "hook": "Sonntagskrimi! Findest du den Tippfehler?",
-    "yt_video_id": "KSkVYz6GeCo"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Amira und das Glatteis (A2–B1)",
-    "hook": "Mini-Story Glatteis"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Shopping-Wörter (Angebot, Gutschein, Warenkorb) – Cyber Monday",
-    "hook": "Morgen ist Cyber Monday – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Bahn-Fahrplan 2027 ab 13.12. (Sprinter Hamburg–München, Frecciarossa Rom, Baustelle Berlin–Hannover)",
-    "hook": "Neuer Bahn-Fahrplan: Das ändert sich",
-    "yt_video_id": "Epc5TFcJwwU"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Jugendwörter 2026 (Peak, Crashout, Ragebait)",
-    "hook": "Nur für Gen Z? Findest du den Tippfehler?",
-    "yt_video_id": "toox7H82sPM"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Nikolaus-Wörter (Mandarine, Stiefel, Nikolaus)",
-    "hook": "Bald ist Nikolaus – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Oma und das Jugendwort Ragebait (A2–B1)",
-    "hook": "Mini-Story Jugendwort"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Das ändert sich im Dezember (Google Fotos 30 Tage, Weihnachtspost 21.12., ARD-Sender, Tankrabatt-Ende, Deutschlandticket 66,80 €)",
-    "hook": "Dezember: Das ändert sich jetzt",
-    "yt_video_id": "CNU9_WgozrE"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "DFB-Pokal-Achtelfinale Hertha–Bayern (Pokal, Halbzeit, Achtelfinale)",
-    "hook": "Heute Pokalabend – wo versteckt sich der Fehler?",
-    "yt_video_id": "5GlQSO5c7Qg"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Mina und das Weihnachtspaket (A2–B1)",
-    "hook": "Mini-Story Weihnachtspaket"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Monatsnamen (Dezember, Januar, Februar)",
-    "hook": "Heute ist Dezember – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Barbarazweige zum Barbaratag 4.12. (Legende, Kältereiz/Tiefkühlfach, Glück)",
-    "hook": "Dieser Zweig blüht an Weihnachten",
-    "yt_video_id": "SQf5VkszYME"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Spielzeug-Wörter (Puzzle, Kuscheltier, Spielzeug) – PK Spielwarenbranche Nürnberg",
-    "hook": "Wunschzettel-Zeit! Findest du den Tippfehler?",
-    "yt_video_id": "tecQVMOiYU4"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Erkältungswörter (Husten, Schnupfen, Fieber)",
-    "hook": "Erkältungszeit – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Ana und die Barbarazweige (A2–B1)",
-    "hook": "Mini-Story Barbarazweige"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Erste SMS der Welt (3.12.1992, Merry Christmas, Papworth, Computer, 160 Zeichen)",
-    "hook": "Die erste SMS hatte nur 2 Wörter",
-    "yt_video_id": "p2KrQvE3G0o"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Frostwörter (Eiszapfen, Raureif, Eisregen) – Frost zum 2. Advent",
-    "hook": "Frost-Alarm! Findest du den Tippfehler?",
-    "yt_video_id": "l99fuaxqHjQ"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Malik und der Nikolausstiefel (A2–B1)",
-    "hook": "Mini-Story Nikolausstiefel"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Handy-Wörter (Nachricht, Akku, Handy) – 34 Jahre SMS",
-    "hook": "Die erste SMS: 1992 – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Ultranet: erste Nord-Süd-Stromautobahn geht in Betrieb (340 km, Hybridleitung, 2000 MW)",
-    "hook": "Deutschlands erste Stromautobahn geht heute ans Netz",
-    "yt_video_id": "6aHGIlKvlj0"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Freitagsspiel Bayern–Paderborn (Heimsieg, Flutlicht, Aufsteiger)",
-    "hook": "Freitagsspiel! Findest du den Tippfehler?",
-    "yt_video_id": "SzGlyjNWmSo"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Strom-Wörter (Steckdose, Ladekabel, Glühbirne) – Ultranet",
-    "hook": "Neue Stromautobahn – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Sofia und das Wichteln (A2–B1)",
-    "hook": "Mini-Story Wichteln"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Nikolaus-Bauernregeln & Kalenderreform 1582 (Lostag, 16.12. nach altem Kalender, DWD-Prognose)",
-    "hook": "Nikolaus war früher 10 Tage später",
-    "yt_video_id": "iQuRCc9f4_w"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Wetten, dass..? mit Kaulitz aus Halle (Wettkönig, Saalwette, Außenwette)",
-    "hook": "Heute: Wetten, dass..? Findest du den Tippfehler?",
-    "yt_video_id": "vN9DJsJP874"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Lena und die Bauernregel (A2–B1)",
-    "hook": "Mini-Story Bauernregel"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Fernseh-Wörter (Sendung, Zuschauer, Fernseher) – Wetten, dass..?",
-    "hook": "Samstagabend-TV – welches Wort ist falsch?"
-  }
+ {
+  "date": "2026-11-25",
+  "channel": "test",
+  "format": "fehler",
+  "topic": "Brötchen/Fahrrad/Gemüse"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Weihnachtswörter (Glühwein, Schneemann, Plätzchen)",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Black Friday Fake-Rabatte",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Alltagswörter (Bahnhof, Fahrkarte, Rechnung)"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Der erste Tag beim Bäcker (A2)"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "5 Fakten Nürnberger Christkindlesmarkt (Eröffnung heute)",
+  "hook": "Heute öffnet er: 5 Fakten",
+  "yt_video_id": "j2S60oLcaOw"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Fußballwörter (Abseits, Elfmeter, Torwart)",
+  "hook": "Freitagsspiel! Findest du den Tippfehler?",
+  "yt_video_id": "f1Li9Fp0E5g"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Mein erster Weihnachtsmarkt (A2–B1)",
+  "hook": "Mini-Story Weihnachtsmarkt"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Winterkleidung (Mütze, Handschuh, Winterjacke)",
+  "hook": "Es wird kalt – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Geschichte Adventskranz (Wichern 1839, Wagenrad, 24 Kerzen) – 1. Advent morgen",
+  "hook": "Der erste Adventskranz war ein Wagenrad",
+  "yt_video_id": "1RQE7Pio5pk"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Plätzchen (Zimtstern, Spekulatius, Pfeffernuss)",
+  "hook": "Back-Samstag! Findest du den Tippfehler?",
+  "yt_video_id": "WlRmw2UjuNM"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Adventswörter (Kerze, Geschenk, Tannenbaum)",
+  "hook": "Morgen ist Advent – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Kofi und der Adventskranz (A2–B1)",
+  "hook": "Mini-Story Adventskranz"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Geschichte Adventskalender (1900 München, Gerhard Lang, 1926 Schokolade)",
+  "hook": "Der erste Adventskalender hatte keine Türchen",
+  "yt_video_id": "FIa9e50pHOw"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Krimiwörter (Alibi, Kommissar, Zeuge)",
+  "hook": "Sonntagskrimi! Findest du den Tippfehler?",
+  "yt_video_id": "KSkVYz6GeCo"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Amira und das Glatteis (A2–B1)",
+  "hook": "Mini-Story Glatteis"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Shopping-Wörter (Angebot, Gutschein, Warenkorb) – Cyber Monday",
+  "hook": "Morgen ist Cyber Monday – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Bahn-Fahrplan 2027 ab 13.12. (Sprinter Hamburg–München, Frecciarossa Rom, Baustelle Berlin–Hannover)",
+  "hook": "Neuer Bahn-Fahrplan: Das ändert sich",
+  "yt_video_id": "Epc5TFcJwwU"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Jugendwörter 2026 (Peak, Crashout, Ragebait)",
+  "hook": "Nur für Gen Z? Findest du den Tippfehler?",
+  "yt_video_id": "toox7H82sPM"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Nikolaus-Wörter (Mandarine, Stiefel, Nikolaus)",
+  "hook": "Bald ist Nikolaus – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Oma und das Jugendwort Ragebait (A2–B1)",
+  "hook": "Mini-Story Jugendwort"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Das ändert sich im Dezember (Google Fotos 30 Tage, Weihnachtspost 21.12., ARD-Sender, Tankrabatt-Ende, Deutschlandticket 66,80 €)",
+  "hook": "Dezember: Das ändert sich jetzt",
+  "yt_video_id": "CNU9_WgozrE"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "DFB-Pokal-Achtelfinale Hertha–Bayern (Pokal, Halbzeit, Achtelfinale)",
+  "hook": "Heute Pokalabend – wo versteckt sich der Fehler?",
+  "yt_video_id": "5GlQSO5c7Qg"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Mina und das Weihnachtspaket (A2–B1)",
+  "hook": "Mini-Story Weihnachtspaket"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Monatsnamen (Dezember, Januar, Februar)",
+  "hook": "Heute ist Dezember – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Barbarazweige zum Barbaratag 4.12. (Legende, Kältereiz/Tiefkühlfach, Glück)",
+  "hook": "Dieser Zweig blüht an Weihnachten",
+  "yt_video_id": "SQf5VkszYME"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Spielzeug-Wörter (Puzzle, Kuscheltier, Spielzeug) – PK Spielwarenbranche Nürnberg",
+  "hook": "Wunschzettel-Zeit! Findest du den Tippfehler?",
+  "yt_video_id": "tecQVMOiYU4"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Erkältungswörter (Husten, Schnupfen, Fieber)",
+  "hook": "Erkältungszeit – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Ana und die Barbarazweige (A2–B1)",
+  "hook": "Mini-Story Barbarazweige"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Erste SMS der Welt (3.12.1992, Merry Christmas, Papworth, Computer, 160 Zeichen)",
+  "hook": "Die erste SMS hatte nur 2 Wörter",
+  "yt_video_id": "p2KrQvE3G0o"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Frostwörter (Eiszapfen, Raureif, Eisregen) – Frost zum 2. Advent",
+  "hook": "Frost-Alarm! Findest du den Tippfehler?",
+  "yt_video_id": "l99fuaxqHjQ"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Malik und der Nikolausstiefel (A2–B1)",
+  "hook": "Mini-Story Nikolausstiefel"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Handy-Wörter (Nachricht, Akku, Handy) – 34 Jahre SMS",
+  "hook": "Die erste SMS: 1992 – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Ultranet: erste Nord-Süd-Stromautobahn geht in Betrieb (340 km, Hybridleitung, 2000 MW)",
+  "hook": "Deutschlands erste Stromautobahn geht heute ans Netz",
+  "yt_video_id": "6aHGIlKvlj0"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Freitagsspiel Bayern–Paderborn (Heimsieg, Flutlicht, Aufsteiger)",
+  "hook": "Freitagsspiel! Findest du den Tippfehler?",
+  "yt_video_id": "SzGlyjNWmSo"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Strom-Wörter (Steckdose, Ladekabel, Glühbirne) – Ultranet",
+  "hook": "Neue Stromautobahn – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Sofia und das Wichteln (A2–B1)",
+  "hook": "Mini-Story Wichteln"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Nikolaus-Bauernregeln & Kalenderreform 1582 (Lostag, 16.12. nach altem Kalender, DWD-Prognose)",
+  "hook": "Nikolaus war früher 10 Tage später",
+  "yt_video_id": "iQuRCc9f4_w"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Wetten, dass..? mit Kaulitz aus Halle (Wettkönig, Saalwette, Außenwette)",
+  "hook": "Heute: Wetten, dass..? Findest du den Tippfehler?",
+  "yt_video_id": "vN9DJsJP874"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Lena und die Bauernregel (A2–B1)",
+  "hook": "Mini-Story Bauernregel"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Fernseh-Wörter (Sendung, Zuschauer, Fernseher) – Wetten, dass..?",
+  "hook": "Samstagabend-TV – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "YouTube-Rückblick 2026 Deutschland (Top-Trends WM, Michael Jackson, Katseye, Squishy, GTA 6; Creator Arda Saatçi 600 km)",
+  "hook": "Das war DAS YouTube-Thema 2026",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Biathlon-Weltcup Hochfilzen, Staffeln (Staffel, Strafrunde, Gewehr)",
+  "hook": "Biathlon in Hochfilzen – findest du den Tippfehler?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Jonas und sein YouTube-Rückblick (A2–B1)",
+  "hook": "Mini-Story Jahresrückblick"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Wintersport-Wörter (Schlitten, Schneeball, Langlauf) – Kälte im Anmarsch",
+  "hook": "Bald kommt die Kälte – welches Wort ist falsch?"
+ }
 ]
