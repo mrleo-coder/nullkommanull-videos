@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "IN 2 WOCHEN: FERIEN 🎒",
+    "WELCHES WORT",
+    "IST FALSCH?"
+  ],
+  "levels": [
+    {
+      "word": "Zeugnis",
+      "odd": "Zeugniss",
+      "at": 10
+    },
+    {
+      "word": "Schulhof",
+      "odd": "Schullhof",
+      "at": 23
+    },
+    {
+      "word": "Pause",
+      "odd": "Pauße",
+      "at": 3
+    }
+  ],
+  "cta": "Was ist dein Lieblingsfach? 📚",
+  "tiktok_caption": "Schul-Quiz 🎒 In zwei Wochen starten in Deutschland die ersten Weihnachtsferien! Lern das Zeugnis, der Schulhof, die Pause – findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #schule #quiz"
+}

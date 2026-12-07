@@ -1,0 +1,42 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "ERST REGEN, DANN FROST ❄️",
+    "FINDEST DU DEN",
+    "TIPPFEHLER?"
+  ],
+  "levels": [
+    {
+      "word": "Schauer",
+      "odd": "Schauher",
+      "at": 6
+    },
+    {
+      "word": "Graupel",
+      "odd": "Graubel",
+      "at": 25
+    },
+    {
+      "word": "Dauerfrost",
+      "odd": "Dauerforst",
+      "at": 14
+    }
+  ],
+  "cta": "Regen oder Schnee – was ist dir lieber? ☔",
+  "yt_title": "Nur 1 % finden ALLE drei Tippfehler ☔❄️ #shorts",
+  "yt_description": "Wetter-Achterbahn in Deutschland: Laut wetter.com wird es diese Woche erst mild und nass mit Regen, am Wochenende kommt die Kälte zurück – örtlich sogar Dauerfrost und Schneeflocken. Passend dazu: Findest du in drei Levels das falsch geschriebene Wort? Schreib dein Ergebnis in die Kommentare!\n\nQuelle: wetter.com „Doppelter Wetterwechsel: Erst milder mit Glätte, dann kehrt der Winter zurück“ (6.12.2026).\n\n#wetter #rätsel #findedenfehler #winter #shorts",
+  "yt_tags": [
+    "Wetter",
+    "Wetterwechsel",
+    "Dauerfrost",
+    "Graupel",
+    "Rätsel",
+    "Finde den Fehler",
+    "Tippfehler",
+    "Nur 1 Prozent",
+    "Winter",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}

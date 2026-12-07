@@ -1,0 +1,47 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Wer hat zuerst Weihnachtsferien?",
+  "badge": "WEIHNACHTSFERIEN 2026",
+  "outroTitle": "FERIEN-CHECK",
+  "sentences": [
+    "In genau *zwei Wochen* starten die ersten Weihnachtsferien in Deutschland.",
+    "Zuerst frei: *Hamburg*, *Schleswig-Holstein* und *Mecklenburg-Vorpommern*.",
+    "Dazu kommen *Sachsen-Anhalt* und das *Saarland*.",
+    "Ihr erster Ferientag ist Montag, der *21. Dezember*.",
+    "Die meisten anderen Länder folgen zwei Tage später, am *23. Dezember*.",
+    "Und Bayern? Dort beginnen die Ferien erst an *Heiligabend*.",
+    "Am längsten frei haben die Schüler in *Hessen*: bis zum *12. Januar*.",
+    "Im Saarland ist der letzte Ferientag dagegen schon *Silvester*.",
+    "Na, gehört dein Bundesland zu den Glücklichen?"
+  ],
+  "vocab": [
+    {
+      "de": "21.12.",
+      "hint": "HH, MV, SL, ST, SH"
+    },
+    {
+      "de": "24.12.",
+      "hint": "Bayern startet zuletzt"
+    },
+    {
+      "de": "12.01.",
+      "hint": "Hessen – letzter Ferientag"
+    }
+  ],
+  "question": "Wann starten DEINE Ferien?",
+  "yt_title": "Diese 5 Bundesländer haben ZUERST Weihnachtsferien 🎄 #shorts",
+  "yt_description": "In zwei Wochen geht's los: Hamburg, Mecklenburg-Vorpommern, Saarland, Sachsen-Anhalt und Schleswig-Holstein starten am 21. Dezember 2026 in die Weihnachtsferien. Die meisten anderen Länder folgen am 23.12., Bayern erst an Heiligabend. Am längsten frei: Hessen bis zum 12. Januar 2027. Wann starten deine Ferien? Schreib's in die Kommentare!\n\nQuelle: Kultusministerkonferenz (KMK), Ferienkalender Schuljahr 2026/2027 (kmk.org).\n\n#weihnachtsferien #ferien #schule #wusstestdu #shorts",
+  "yt_tags": [
+    "Weihnachtsferien",
+    "Weihnachtsferien 2026",
+    "Ferien",
+    "Schulferien",
+    "Schule",
+    "Bundesländer",
+    "Weihnachten",
+    "Wusstest du",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}

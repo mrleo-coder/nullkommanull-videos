@@ -20,7 +20,9 @@ export const Story: React.FC<StoryProps> = ({title, badge, outroTitle = 'NEUE WÃ
   if (cur < 0) cur = t < sentences[0].start ? 0 : sentences.length - 1;
   // Smooth scroll: each sentence block is measured approximately by char count.
   const lineH = 78, charsPerLine = 30;
-  const heights = sentences.map(s => Math.ceil(s.text.replace(/\*/g, '').length / charsPerLine) * lineH + 34);
+  // Estimate lines with a simple word wrap (char-count division underestimated wrapped lines and caused overlaps).
+  const lines = (txt: string) => txt.replace(/\*/g, '').split(/[\s-]+/).reduce((a, w) => {const l = a.cur ? a.cur + 1 + w.length : w.length; return l > charsPerLine - 2 ? {n: a.n + 1, cur: w.length} : {n: a.n, cur: l};}, {n: 1, cur: 0}).n;
+  const heights = sentences.map(s => lines(s.text) * lineH + 34);
   const offsets = heights.reduce<number[]>((a, h, i) => [...a, (a[i - 1] ?? 0) + (i ? heights[i - 1] : 0)], []).map((_, i) => heights.slice(0, i).reduce((x, y) => x + y, 0));
   const target = (i: number) => offsets[i] + heights[i] / 2;
   const s0 = sentences[cur];

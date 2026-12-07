@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Paul und der Wetterbericht",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Am Montagabend schaut Paul den *Wetterbericht* im Fernsehen.",
+    "„Diese Woche wird es mild und *nass*“, sagt die Moderatorin.",
+    "Paul freut sich nicht. Er wollte doch am Wochenende *Schlittschuh laufen*!",
+    "Am Dienstag regnet es. Am Mittwoch regnet es *schon wieder*.",
+    "Paul vergisst jeden Tag seinen *Regenschirm* und kommt klatschnass ins Büro.",
+    "Doch am Freitag sagt die Moderatorin: „Zum Wochenende wird es *kälter*.“",
+    "Am Samstag schaut Paul aus dem Fenster: Es fallen die ersten *Schneeflocken*.",
+    "Er holt seine Schlittschuhe aus dem Keller und lacht: „*Endlich* Winter!“"
+  ],
+  "vocab": [
+    {"de": "der Wetterbericht", "hint": "Infos zum Wetter"},
+    {"de": "klatschnass", "hint": "sehr, sehr nass"},
+    {"de": "endlich", "hint": "nach langem Warten"}
+  ],
+  "question": "Wie ist das Wetter heute bei dir?",
+  "tiktok_caption": "Mini-Story A2–B1: Paul und der Wetterbericht ☔❄️ Diese Woche in Deutschland: erst Regen, dann wird es kälter. Lies mit und lerne: der Wetterbericht, klatschnass, endlich. Wie ist das Wetter bei dir? #deutschlernen #learngerman #deutsch #wetter #a2 #b1"
+}
