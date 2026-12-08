@@ -408,5 +408,39 @@
     "format": "story",
     "topic": "Paul und der Wetterbericht (A2–B1)",
     "hook": "Mini-Story Wetterbericht"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Wasserverbrauch DE zur UN-Wasserkonferenz Abu Dhabi (121 L/Tag 2023, 147 L 1990, 36 % Bad, 27 % Toilette, 4 % Essen/Trinken; 2,1 Mrd. ohne sicheres Trinkwasser)",
+    "hook": "Wie viel Wasser verbrauchst du?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Champions League Bayern–Slavia Prag, Man Utd–Leipzig (Ligaphase, Henkelpott, Torjäger)",
+    "hook": "Champions-League-Abend – nur 1 % sehen den Fehler",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Elif und der Fußballabend (A2–B1)",
+    "hook": "Mini-Story Fußballabend"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Bad-Wörter (Dusche, Wasserhahn, Waschbecken) – UN-Wasserkonferenz",
+    "hook": "Wasser-Quiz – finde das falsche Wort"
   }
 ]

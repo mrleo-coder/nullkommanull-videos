@@ -1,0 +1,46 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Wie viel Wasser verbrauchst du?",
+  "badge": "WASSERKONFERENZ 2026",
+  "outroTitle": "WASSER-CHECK",
+  "sentences": [
+    "Heute startet in Abu Dhabi die große *Wasserkonferenz* der Vereinten Nationen.",
+    "Weltweit haben *2,1 Milliarden* Menschen kein sicheres Trinkwasser.",
+    "Und wir in Deutschland? Wir verbrauchen rund *121 Liter* pro Kopf und Tag.",
+    "Im Jahr *1990* waren es noch *147 Liter*.",
+    "Das meiste fließt ins Bad: *36 Prozent* für Duschen, Baden und Körperpflege.",
+    "Fast genauso viel spülen wir die *Toilette* runter: *27 Prozent*.",
+    "Für Essen und Trinken brauchen wir nur *4 Prozent* – etwa *fünf Liter*.",
+    "Hättest du das gedacht?"
+  ],
+  "vocab": [
+    {
+      "de": "121 Liter",
+      "hint": "pro Kopf und Tag (2023)"
+    },
+    {
+      "de": "27 %",
+      "hint": "für die Toilettenspülung"
+    },
+    {
+      "de": "2,1 Mrd.",
+      "hint": "ohne sicheres Trinkwasser"
+    }
+  ],
+  "question": "Wie lange duschst DU?",
+  "yt_title": "So viel Wasser spülst du jeden Tag das Klo runter 🚽💧 #shorts",
+  "yt_description": "Heute (8.12.2026) beginnt in Abu Dhabi die UN-Wasserkonferenz – weltweit haben 2,1 Milliarden Menschen kein sicher verwaltetes Trinkwasser. In Deutschland verbrauchen wir laut BDEW rund 121 Liter Trinkwasser pro Kopf und Tag (2023), 1990 waren es 147 Liter. 36 % gehen fürs Duschen, Baden und Körperpflege drauf, 27 % für die Toilettenspülung, nur 4 % für Essen und Trinken. Wie lange duschst du? Schreib's in die Kommentare!\n\nQuellen: BDEW „Zahl der Woche: 121 Liter Leitungswasser“; Smart Water Magazine / UN DESA zur UN Water Conference 2026 (8.–10.12.2026, Abu Dhabi).\n\n#wasser #wusstestdu #fakten #nachhaltigkeit #shorts",
+  "yt_tags": [
+    "Wasser",
+    "Wasserverbrauch",
+    "Trinkwasser",
+    "UN-Wasserkonferenz",
+    "Abu Dhabi",
+    "Wusstest du",
+    "Fakten",
+    "Wasser sparen",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}

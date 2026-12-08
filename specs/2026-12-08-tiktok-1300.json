@@ -1,0 +1,32 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Elif und der Fußballabend",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Heute ist Dienstag, und Elif hat einen großen *Plan*.",
+    "Am Abend spielt ihr Lieblingsverein in der *Champions League*.",
+    "Sie lädt ihre Freunde ein und kauft *Brezeln* und Getränke.",
+    "Um neun Uhr ist *Anpfiff*. Alle sitzen gespannt vor dem Fernseher.",
+    "Doch plötzlich ist das Bild weg – der *Stream* hängt!",
+    "Elif wird *nervös* und startet schnell den Router neu.",
+    "Nach zwei Minuten läuft das Spiel wieder. *Zum Glück*!",
+    "Genau in diesem Moment fällt ein Tor – und alle *jubeln*."
+  ],
+  "vocab": [
+    {
+      "de": "der Anpfiff",
+      "hint": "der Start vom Spiel"
+    },
+    {
+      "de": "nervös",
+      "hint": "unruhig, aufgeregt"
+    },
+    {
+      "de": "jubeln",
+      "hint": "laut vor Freude rufen"
+    }
+  ],
+  "question": "Schaust du heute Fußball?",
+  "tiktok_caption": "Mini-Story A2–B1: Elif und der Fußballabend ⚽ Heute Abend ist Champions League! Lies mit und lerne: der Anpfiff, nervös, jubeln. Schaust du heute Fußball? #deutschlernen #learngerman #deutsch #championsleague #a2 #b1"
+}

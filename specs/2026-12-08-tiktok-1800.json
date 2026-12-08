@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "WASSER-QUIZ 💧",
+    "FINDE DAS",
+    "FALSCHE WORT!"
+  ],
+  "levels": [
+    {
+      "word": "Dusche",
+      "odd": "Dushe",
+      "at": 22
+    },
+    {
+      "word": "Wasserhahn",
+      "odd": "Wasserhan",
+      "at": 5
+    },
+    {
+      "word": "Waschbecken",
+      "odd": "Waschbeken",
+      "at": 36
+    }
+  ],
+  "cta": "Duschen oder baden – was machst du lieber? 🛁",
+  "tiktok_caption": "Wasser-Quiz 💧 Heute startet die UN-Wasserkonferenz – und wir lernen Wörter aus dem Bad: die Dusche, der Wasserhahn, das Waschbecken. Findest du den Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #wasser"
+}
