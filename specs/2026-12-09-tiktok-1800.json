@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Nora und das Elektroauto",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Nora fährt heute zum ersten Mal ein *Elektroauto*.",
+    "Sie möchte ihre Oma auf dem Land *besuchen*.",
+    "Nach einer Stunde zeigt das Auto: Die *Reichweite* ist nur noch 40 Kilometer.",
+    "Nora sucht schnell eine *Ladesäule* in der Nähe.",
+    "Vor einem Supermarkt findet sie eine – aber dort *parkt* schon ein anderes Auto!",
+    "Zum Glück kommt der Fahrer nach fünf Minuten *zurück*.",
+    "Während das Auto *lädt*, kauft Nora einen Kuchen für ihre Oma.",
+    "Am Ende kommt sie *pünktlich* an – mit vollem Akku und Kuchen."
+  ],
+  "vocab": [
+    {"de": "die Reichweite", "hint": "wie weit das Auto noch fahren kann"},
+    {"de": "die Ladesäule", "hint": "hier lädt man ein E-Auto"},
+    {"de": "pünktlich", "hint": "genau zur richtigen Zeit"}
+  ],
+  "question": "Würdest du ein E-Auto fahren?",
+  "tiktok_caption": "Mini-Story A2–B1: Nora und das Elektroauto 🔋🚗 Heute diskutiert die EU über das Verbrenner-Aus – und Nora fährt zum ersten Mal elektrisch. Lies mit und lerne: die Reichweite, die Ladesäule, pünktlich. Würdest du ein E-Auto fahren? #deutschlernen #learngerman #deutsch #elektroauto #a2 #b1"
+}

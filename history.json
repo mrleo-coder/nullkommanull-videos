@@ -442,5 +442,39 @@
     "format": "fehler",
     "topic": "Bad-Wörter (Dusche, Wasserhahn, Waschbecken) – UN-Wasserkonferenz",
     "hook": "Wasser-Quiz – finde das falsche Wort"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Organspende: Bundestag stimmt über Widerspruchslösung ab (985 Spender 2025, 8.199 Warteliste, 11 vs. Spanien 48 pro Mio., 2020 gescheitert, 254 Abgeordnete)",
+    "hook": "Organspende: Heute entscheidet der Bundestag",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "EU-Autopaket/Verbrenner-Aus (Tankstelle, Autobahn, Elektroauto)",
+    "hook": "Verbrenner-Aus? Findest du alle 3 Fehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Bundestag-Wörter (Gesetz, Abstimmung, Abgeordnete) – Organspende-Abstimmung",
+    "hook": "Heute stimmt der Bundestag ab – finde den Fehler"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Nora und das Elektroauto (A2–B1)",
+    "hook": "Mini-Story Elektroauto"
   }
 ]

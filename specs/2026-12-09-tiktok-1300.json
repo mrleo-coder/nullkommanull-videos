@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["HEUTE STIMMT", "DER BUNDESTAG AB 🏛️", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Gesetz", "odd": "Gesez", "at": 14},
+    {"word": "Abstimmung", "odd": "Abstimung", "at": 31},
+    {"word": "Abgeordnete", "odd": "Abgeortnete", "at": 4}
+  ],
+  "cta": "Welches Wort war für dich neu? 🏛️",
+  "tiktok_caption": "Bundestag-Quiz 🏛️ Heute stimmt der Bundestag über die Organspende ab – wir lernen die Wörter dazu: das Gesetz, die Abstimmung, die Abgeordneten. Findest du alle 3 Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #bundestag"
+}

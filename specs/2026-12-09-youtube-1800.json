@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["VERBRENNER-AUS? 🚗", "FINDEST DU", "ALLE 3 FEHLER?"],
+  "levels": [
+    {"word": "Tankstelle", "odd": "Tankstele", "at": 26},
+    {"word": "Autobahn", "odd": "Autoban", "at": 9},
+    {"word": "Elektroauto", "odd": "Elecktroauto", "at": 34}
+  ],
+  "cta": "Was fährst du? 🚗",
+  "yt_title": "Verbrenner oder E-Auto? Findest du ALLE 3 Fehler? 🚗 #shorts",
+  "yt_description": "Die EU-Staaten wollen sich heute (9.12.2026) beim Autopaket auf eine Position zum „Verbrenner-Aus“ einigen. Passend dazu das Auto-Rätsel: Findest du in drei Levels das falsch geschriebene Wort – bevor die Zeit abläuft? Schreib dein Ergebnis in die Kommentare – und ob du Verbrenner oder E-Auto fährst!\n\nQuelle: WirtschaftsWoche/dpa „EU-Staaten streben Einigung zum Verbrenner-Aus an“ (9.12.2026).\n\n#rätsel #findedenfehler #auto #verbrenner #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Verbrenner-Aus", "E-Auto", "Elektroauto", "Auto", "EU", "Rechtschreibung", "Quiz", "Shorts", "NullKommaNull"]
+}
