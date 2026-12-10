@@ -8,7 +8,7 @@ export const fehlerMeta: CalculateMetadataFunction<FehlerProps> = ({props}) => (
 const LABELS = ['LEICHT', 'MITTEL', 'SCHWER', 'PROFI', 'GENIE'], COLORS = [GREEN, ACC, RED, '#b46bff', '#ff8a3d'];
 
 const Grid: React.FC<{l: FehlerProps['levels'][0]; reveal: number; blur?: number}> = ({l, reveal, blur = 0}) => {
-  const len = Math.max(l.word.length, l.odd.length), fs = len > 9 ? 36 : len > 8 ? 40 : 44;
+  const len = Math.max(l.word.length, l.odd.length), fs = Math.min(44, Math.floor(360 / len));
   const cw = 250, ch = 104, x0 = (1080 - cw * COLS) / 2, y0 = 430, r = Math.floor(l.at / COLS), c = l.at % COLS;
   return (
     <AbsoluteFill style={{filter: blur ? `blur(${blur}px)` : undefined}}>

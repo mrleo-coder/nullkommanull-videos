@@ -476,5 +476,39 @@
     "format": "story",
     "topic": "Nora und das Elektroauto (A2–B1)",
     "hook": "Mini-Story Elektroauto"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Nobelpreisverleihung heute: Hegemann & Nagel (DE) + Deisseroth, Optogenetik, Grünalge Chlamydomonas, 16 Uhr Stockholm, Nobel †10.12.1896, 12 Mio. SEK",
+    "hook": "Eine Alge bringt zwei Deutschen den Nobelpreis",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Erkältungswelle (Taschentuch, Halsschmerzen, Kamillentee) – RKI 6,5 Mio. ARE/Woche",
+    "hook": "Erkältungswelle – nur 1 % finden alle 3 Fehler",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Tim meldet sich krank (A2–B1; sich krankmelden, Termin, Krankschreibung)",
+    "hook": "Mini-Story Krankmeldung"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Nobelpreis-Wörter (Forschung, Wissenschaft, Auszeichnung)",
+    "hook": "Heute ist Nobelpreis-Tag – finde den Fehler"
   }
 ]

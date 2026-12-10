@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["HEUTE IST", "NOBELPREIS-TAG 🏅", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Forschung", "odd": "Forschnug", "at": 12},
+    {"word": "Wissenschaft", "odd": "Wissenshaft", "at": 28},
+    {"word": "Auszeichnung", "odd": "Auszeichung", "at": 5}
+  ],
+  "cta": "Welches Wort war für dich neu? 🏅",
+  "tiktok_caption": "Nobelpreis-Quiz 🏅 Heute werden in Stockholm die Nobelpreise verliehen – zwei Preisträger kommen aus Deutschland! Wir lernen die Wörter dazu: die Forschung, die Wissenschaft, die Auszeichnung. Findest du alle 3 Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #nobelpreis"
+}

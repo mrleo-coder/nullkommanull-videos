@@ -1,0 +1,26 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Eine Alge bringt zwei Deutschen den Nobelpreis",
+  "badge": "NOBELPREIS · 10. DEZEMBER",
+  "outroTitle": "NOBELPREIS-CHECK",
+  "sentences": [
+    "Heute bekommen zwei Deutsche den *Nobelpreis* – wegen einer winzigen Alge.",
+    "Peter *Hegemann* und Georg *Nagel* teilen sich den Medizin-Nobelpreis mit Karl Deisseroth aus den USA.",
+    "Hegemann hat untersucht, wie die Grünalge *Chlamydomonas* zum Licht schwimmt.",
+    "Dabei entdeckten die Forscher ein Eiweiß, das auf *Licht* reagiert.",
+    "Daraus wurde die *Optogenetik*: Mit Licht kann man Zellen gezielt an- und ausschalten.",
+    "Heute um *16 Uhr* deutscher Zeit ist die Verleihung in Stockholm.",
+    "Der Termin ist kein Zufall: Am *10. Dezember 1896* starb Alfred Nobel.",
+    "Pro Kategorie gibt es *12 Millionen* Kronen – etwa eine Million Euro."
+  ],
+  "vocab": [
+    {"de": "2 von 3", "hint": "Medizin-Preisträger kommen aus Deutschland"},
+    {"de": "16 Uhr", "hint": "Verleihung in Stockholm"},
+    {"de": "12 Mio.", "hint": "Kronen Preisgeld pro Kategorie"}
+  ],
+  "question": "Welche Erfindung verdient DEINEN Nobelpreis?",
+  "yt_title": "Eine ALGE bringt zwei Deutschen heute den Nobelpreis 🧪 #shorts",
+  "yt_description": "Heute (10.12.2026) werden in Stockholm die Nobelpreise verliehen – ab 16 Uhr deutscher Zeit. Den Medizin-Nobelpreis teilen sich die Deutschen Peter Hegemann (HU Berlin) und Georg Nagel (Uni Würzburg) mit Karl Deisseroth (Stanford). Ausgangspunkt: Hegemann untersuchte, wie die Grünalge Chlamydomonas zum Licht schwimmt – daraus entstand die Optogenetik, mit der man Zellen per Licht an- und ausschalten kann. Der 10. Dezember ist der Todestag von Alfred Nobel (1896). Das Preisgeld liegt 2026 bei 12 Millionen schwedischen Kronen pro Kategorie (rund 1 Mio. Euro). Welche Erfindung verdient deinen Nobelpreis? Schreib's in die Kommentare!\n\nQuellen: Deutsches Ärzteblatt „Optogenetik: Nobelpreis für Medizin geht an zwei Deutsche und einen US-Forscher“ (5.10.2026); Max-Planck-Gesellschaft; Nobelstiftung, Pressemitteilung zum Preisgeld (18.9.2026); netz-trends.de „Nobelpreis 2026: Verleihung in Stockholm“ (10.12.2026).\n\n#nobelpreis #wissenschaft #wusstestdu #fakten #shorts",
+  "yt_tags": ["Nobelpreis", "Nobelpreis 2026", "Optogenetik", "Peter Hegemann", "Georg Nagel", "Medizin", "Wissenschaft", "Stockholm", "Wusstest du", "Fakten", "Shorts", "NullKommaNull"]
+}

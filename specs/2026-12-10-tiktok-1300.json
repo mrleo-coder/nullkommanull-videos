@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Tim meldet sich krank",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Tim wacht auf und hat *Halsschmerzen*.",
+    "Er misst Fieber: 38,5 Grad. Heute kann er nicht *arbeiten*.",
+    "Er ruft seine Chefin an und *meldet sich krank*.",
+    "Dann vereinbart er einen *Termin* beim Hausarzt.",
+    "Die Ärztin sagt: „Das ist eine *Erkältung*. Bleiben Sie drei Tage zu Hause.“",
+    "Sie gibt ihm eine *Krankschreibung* für die Arbeit.",
+    "Zu Hause trinkt Tim viel Tee und *schläft* den ganzen Nachmittag.",
+    "Am Freitag geht es ihm schon viel *besser*."
+  ],
+  "vocab": [
+    {"de": "sich krankmelden", "hint": "dem Chef sagen: Ich bin krank"},
+    {"de": "der Termin", "hint": "feste Uhrzeit, z. B. beim Arzt"},
+    {"de": "die Krankschreibung", "hint": "Papier vom Arzt für die Arbeit"}
+  ],
+  "question": "Was hilft DIR bei einer Erkältung?",
+  "tiktok_caption": "Mini-Story A2–B1: Tim meldet sich krank 🤧 Gerade sind in Deutschland Millionen Menschen erkältet – so sagst du es richtig auf Deutsch. Lies mit und lerne: sich krankmelden, der Termin, die Krankschreibung. Was hilft dir bei einer Erkältung? #deutschlernen #learngerman #deutsch #erkältung #a2 #b1"
+}
