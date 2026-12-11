@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["DEUTSCHLAND", "HAT GEGOOGELT 🔍", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Suchmaschine", "odd": "Suchmaschiene", "at": 14},
+    {"word": "Buckelwal", "odd": "Buckelwahl", "at": 31},
+    {"word": "Rückblick", "odd": "Rückblik", "at": 3}
+  ],
+  "cta": "Welches Wort war für dich neu? 🔍",
+  "tiktok_caption": "Google-Quiz 🔍 Google hat verraten, wonach Deutschland 2026 gesucht hat – auf Platz 2: ein Buckelwal in der Ostsee! Wir lernen die Wörter dazu: die Suchmaschine, der Buckelwal, der Rückblick. Findest du alle 3 Fehler? Schreib dein Level in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #google"
+}

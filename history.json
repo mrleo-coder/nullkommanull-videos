@@ -510,5 +510,39 @@
     "format": "fehler",
     "topic": "Nobelpreis-Wörter (Forschung, Wissenschaft, Auszeichnung)",
     "hook": "Heute ist Nobelpreis-Tag – finde den Fehler"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Google-Jahresrückblick 2026 DE (Suchtrends: 1 Fußball-WM, 2 Buckelwal Timmy, 7 Meme 67; Was macht der Wal?, Darf man Salz streuen?, Warum Diesel teurer?)",
+    "hook": "Platz 2 ist ein Wal: Danach hat Deutschland 2026 gegoogelt",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Freitagsspiel HSV–Schalke, 13. Spieltag (Kopfball, Mannschaft, Nachspielzeit)",
+    "hook": "HSV vs. Schalke – 3 Level, schaffst du alle?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Murat und die 12-Uhr-Regel (A2–B1; volltanken, Zapfsäule, abschaffen) – Bundestag stimmt über Abschaffung ab",
+    "hook": "Mini-Story 12-Uhr-Regel"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Google-Wörter (Suchmaschine, Buckelwal, Rückblick) – Google-Jahresrückblick",
+    "hook": "Deutschland hat gegoogelt – finde den Fehler"
   }
 ]
