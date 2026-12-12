@@ -544,5 +544,39 @@
     "format": "fehler",
     "topic": "Google-Wörter (Suchmaschine, Buckelwal, Rückblick) – Google-Jahresrückblick",
     "hook": "Deutschland hat gegoogelt – finde den Fehler"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Heute vor 125 Jahren: Marconi, erstes Funksignal über den Atlantik (12.12.1901, Poldhu/Cornwall → Signal Hill/Neufundland, Morse-S, Drachen-Antenne, Ionosphäre)",
+    "hook": "Die erste Funknachricht war nur ein Buchstabe",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Weihnachtsbaum-Wochenende vor 3. Advent (Lichterkette, Tannennadel, Nordmanntanne) – 25–33 €/m",
+    "hook": "Zeit für den Baum! Dein Auge gegen die Uhr",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Wetter-Wörter (Schneeregen, Nebel, Regenschirm) – Schneeregen/Glätte am Samstag",
+    "hook": "Schnee oder Regen? Wetter-Wörter – finde den Fehler"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Lina und der neue Fahrplan (A2–B1; der Fahrplan, die Verbindung, umsteigen) – Fahrplanwechsel 13.12., D-Ticket 66,80 €",
+    "hook": "Mini-Story Fahrplanwechsel"
   }
 ]

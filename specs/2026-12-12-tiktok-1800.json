@@ -1,0 +1,23 @@
+{
+  "type": "story",
+  "channel": "tiktok",
+  "title": "Lina und der neue Fahrplan",
+  "badge": "DEUTSCH LERNEN · A2–B1",
+  "sentences": [
+    "Lina fährt jeden Tag mit dem *Zug* zur Arbeit.",
+    "Am Bahnhof sieht sie ein Plakat: „Ab Sonntag gilt der neue *Fahrplan*.“",
+    "Sie denkt: „Fährt mein Zug dann noch um *Viertel nach sieben*?“",
+    "Sie öffnet die App und sucht ihre *Verbindung*.",
+    "Oh nein! Ihr Zug fährt jetzt fünf Minuten *früher*.",
+    "Und sie muss jetzt einmal *umsteigen*.",
+    "Ihr Kollege lacht: „Und im Januar wird das *Deutschlandticket* teurer!“",
+    "Lina seufzt: „Dann stelle ich meinen *Wecker* eben früher.“"
+  ],
+  "vocab": [
+    {"de": "der Fahrplan", "hint": "wann welcher Zug fährt"},
+    {"de": "die Verbindung", "hint": "der Weg mit Bus oder Zug von A nach B"},
+    {"de": "umsteigen", "hint": "in einen anderen Zug wechseln"}
+  ],
+  "question": "Fährst DU mit Bus und Bahn?",
+  "tiktok_caption": "Mini-Story A2–B1: Lina und der neue Fahrplan 🚆 Morgen (13. Dezember) gilt bei der Bahn der neue Fahrplan – und das Deutschlandticket kostet ab 1. Januar 66,80 Euro statt 63 Euro. Lies mit und lerne: der Fahrplan, die Verbindung, umsteigen. Fährst du mit Bus und Bahn? #deutschlernen #learngerman #deutsch #bahn #a2 #b1"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["SCHNEE ODER REGEN? 🌨️", "WETTER-WÖRTER", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Schneeregen", "odd": "Schneerägen", "at": 10},
+    {"word": "Nebel", "odd": "Nebbel", "at": 27},
+    {"word": "Regenschirm", "odd": "Regenschierm", "at": 1}
+  ],
+  "cta": "Wie ist das Wetter bei dir? 🌨️",
+  "tiktok_caption": "Wetter-Quiz 🌨️ Heute gibt es in Deutschland Schneeregen, Schneeschauer und stellenweise Nebel – am Tag nur 0 bis 7 Grad. Wir lernen die Wörter dazu: der Schneeregen, der Nebel, der Regenschirm. Findest du alle 3 Fehler? Wie ist das Wetter bei dir? #deutschlernen #learngerman #deutsch #wortschatz #quiz #wetter"
+}
