@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["NOCH 11 TAGE 🎁", "BIS HEILIGABEND", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Wunschzettel", "odd": "Wunschzetel", "at": 22},
+    {"word": "Geschenkpapier", "odd": "Geschenkpapir", "at": 7},
+    {"word": "Schleife", "odd": "Schleiffe", "at": 35}
+  ],
+  "cta": "Hast du schon alle Geschenke? 🎁",
+  "tiktok_caption": "Geschenke-Quiz 🎁 Heute ist der 3. Advent – noch 11 Tage bis Heiligabend! Wir lernen die Wörter zum Einpacken: der Wunschzettel, das Geschenkpapier, die Schleife. Findest du alle 3 Fehler? Hast du schon alle Geschenke? #deutschlernen #learngerman #deutsch #wortschatz #quiz #weihnachten"
+}

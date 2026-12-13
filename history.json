@@ -578,5 +578,39 @@
     "format": "story",
     "topic": "Lina und der neue Fahrplan (A2–B1; der Fahrplan, die Verbindung, umsteigen) – Fahrplanwechsel 13.12., D-Ticket 66,80 €",
     "hook": "Mini-Story Fahrplanwechsel"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Luciatag 13.12. (Lichterkrone, Safranbrötchen, Prozession) – Schweden, julianischer Kalender",
+    "hook": "Heute ist Luciatag – 3 Wörter, 3 Fehler",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Geminiden-Höhepunkt (Nacht 13./14.12., bis 150/h, real. 50–80, Asteroid Phaethon 1983, 35 km/s, IMO-Maximum 14.12. ~15 Uhr)",
+    "hook": "Heute Nacht regnet es Sternschnuppen",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Jana und die Sternschnuppen (A2–B1; die Sternschnuppe, sich warm anziehen, sich etwas wünschen) – Geminiden",
+    "hook": "Mini-Story Sternschnuppen"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Geschenke-Wörter (Wunschzettel, Geschenkpapier, Schleife) – 3. Advent, noch 11 Tage",
+    "hook": "Noch 11 Tage bis Heiligabend – finde den Fehler"
   }
 ]

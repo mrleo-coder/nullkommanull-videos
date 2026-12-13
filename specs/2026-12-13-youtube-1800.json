@@ -1,0 +1,26 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Heute Nacht regnet es Sternschnuppen",
+  "badge": "HEUTE NACHT",
+  "outroTitle": "AUF EINEN BLICK",
+  "sentences": [
+    "Heute Nacht fallen *Sternschnuppen* – im besten Fall bis zu *150 pro Stunde*.",
+    "Es sind die *Geminiden*, einer der stärksten Sternschnuppen-Ströme des Jahres.",
+    "Das Besondere: Sie stammen nicht von einem Kometen, sondern von einem *Asteroiden*.",
+    "Er heißt *Phaethon* und wurde erst *1983* entdeckt.",
+    "Sein Staub rast mit rund *35 Kilometern pro Sekunde* in unsere Atmosphäre.",
+    "Dabei verglüht er – und wir sehen lange, helle *Leuchtspuren*.",
+    "Realistisch sind eher *50 bis 80* pro Stunde – wenn der Himmel klar ist.",
+    "Tipp: Raus aus dem Stadtlicht, warm anziehen – ein *Teleskop* brauchst du nicht."
+  ],
+  "vocab": [
+    {"de": "Nacht 13./14.12.", "hint": "beste Nacht – auch 14./15.12."},
+    {"de": "bis zu 150/h", "hint": "realistisch 50–80 pro Stunde"},
+    {"de": "Phaethon", "hint": "Asteroid, entdeckt 1983"}
+  ],
+  "question": "Hast DU schon mal eine Sternschnuppe gesehen?",
+  "yt_title": "Heute Nacht: bis zu 150 Sternschnuppen pro Stunde 🌠 #shorts",
+  "yt_description": "Die Geminiden erreichen ihren Höhepunkt: Das berechnete Maximum liegt laut Internationaler Meteor-Organisation am 14. Dezember gegen 15 Uhr – am Tag. Zum Beobachten sind daher die Nächte vom 13. auf den 14. und vom 14. auf den 15. Dezember am besten. Unter idealen Bedingungen sind bis zu 150 Sternschnuppen pro Stunde möglich, realistisch eher 50 bis 80. Ungewöhnlich: Der Strom stammt nicht von einem Kometen, sondern vom Asteroiden Phaethon (entdeckt 1983). Die Staubteilchen treffen mit rund 35 km/s auf die Atmosphäre. Neumond war am 9. Dezember, der Mond stört also kaum – nur Wolken und Nebel können die Sicht verderben. Hast du schon mal eine Sternschnuppe gesehen? Schreib's in die Kommentare!\n\nQuellen: Frankfurter Rundschau/Heidelberg24 „Geminiden mit bis zu 150 Sternschnuppen pro Stunde“ (04.12.2026); Sonntagsblatt „Sternschnuppen im Dezember: Wann die Geminiden 2026 kommen“ (05.12.2026).\n\n#sternschnuppen #geminiden #wusstestdu #astronomie #fakten #shorts",
+  "yt_tags": ["Sternschnuppen", "Geminiden", "Geminiden 2026", "Meteorschauer", "Phaethon", "Astronomie", "Wusstest du", "Fakten", "Weltraum", "Shorts", "NullKommaNull"]
+}

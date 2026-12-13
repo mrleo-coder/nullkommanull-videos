@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["🕯️ HEUTE IST LUCIATAG", "3 WÖRTER · 3 FEHLER", "SCHAFFST DU'S?"],
+  "levels": [
+    {"word": "Lichterkrone", "odd": "Lichterkrohne", "at": 14},
+    {"word": "Safranbrötchen", "odd": "Safranbrötschen", "at": 31},
+    {"word": "Prozession", "odd": "Prozesion", "at": 4}
+  ],
+  "cta": "Kanntest du das Luciafest? 🕯️",
+  "yt_title": "Luciatag-Rätsel 🕯️ Findest du alle 3 Fehler in 6 Sekunden? #shorts",
+  "yt_description": "Heute, am 13. Dezember, ist Luciatag! In Schweden zieht Lucia im weißen Gewand mit einer Lichterkrone auf dem Kopf durch Schulen, Kirchen und Büros – begleitet von Liedern. Dazu gibt es Safranbrötchen („Lussekatter“). Warum gerade heute? Im alten julianischen Kalender war der 13. Dezember der kürzeste Tag des Jahres. Passend dazu das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Kanntest du das Luciafest? Schreib's in die Kommentare!\n\nQuelle: Visit Sweden, „Lucia – a Swedish Christmas tradition“ (visitsweden.com).\n\n#rätsel #findedenfehler #lucia #schweden #weihnachten #quiz #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Luciatag", "Lucia", "Schweden", "Lichterfest", "Advent", "Rechtschreibung", "Quiz", "Shorts", "NullKommaNull"]
+}
