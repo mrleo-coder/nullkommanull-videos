@@ -612,5 +612,39 @@
     "format": "fehler",
     "topic": "Geschenke-Wörter (Wunschzettel, Geschenkpapier, Schleife) – 3. Advent, noch 11 Tage",
     "hook": "Noch 11 Tage bis Heiligabend – finde den Fehler"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Heute vor 115 Jahren: Amundsen am Südpol (14.12.1911, 5 Männer, 52 Hunde, 1400 km, Tagebuch 15.12., Scott 35 Tage später, 20 km vor Depot, Framheim)",
+    "hook": "Zwei Teams, ein Ziel – nur einer kommt lebend zurück",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Neue Euro-Banknoten-Design, Lagarde 17:30 (Eisvogel, Weißstorch, Beethoven) – 10 Entwürfe, fast 10 Mio. Stimmen",
+    "hook": "Neue Euro-Scheine! Eisvogel oder Beethoven?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Wohnungs-Wörter (Vermieter, Nebenkosten, Kaution) – Mietrechtskommission übergibt Vorschläge an Hubig",
+    "hook": "Wohnung mieten? 3 wichtige Wörter – finde den Fehler"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Sami und das Referat (A2–B1; das Referat, erreichen, aufgeben) – 115 Jahre Amundsen am Südpol",
+    "hook": "Mini-Story Referat Südpol"
   }
 ]

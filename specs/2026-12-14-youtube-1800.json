@@ -1,0 +1,14 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": ["💶 NEUE EURO-SCHEINE!", "EISVOGEL ODER BEETHOVEN?", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Eisvogel", "odd": "Eisfogel", "at": 26},
+    {"word": "Weißstorch", "odd": "Weißstorck", "at": 9},
+    {"word": "Beethoven", "odd": "Bethoven", "at": 33}
+  ],
+  "cta": "Welches Motiv hättest DU gewählt? 💶",
+  "yt_title": "Neue Euro-Scheine: Eisvogel oder Beethoven? Finde den Fehler 💶 #shorts",
+  "yt_description": "Heute um 17:30 Uhr stellt EZB-Präsidentin Christine Lagarde in Frankfurt das Design der neuen Euro-Banknoten vor. Zur Wahl standen zehn Entwürfe in zwei Themen: „Europäische Kultur“ – mit Persönlichkeiten wie Beethoven, Marie Curie, Leonardo da Vinci und Maria Callas – und „Flüsse und Vögel“ mit Motiven wie Eisvogel und Weißstorch. Fast zehn Millionen Menschen haben online mitabgestimmt. In Umlauf kommen die neuen Scheine schrittweise erst ab Anfang der 2030er Jahre. Passend dazu das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Welches Motiv hättest du gewählt? Schreib's in die Kommentare!\n\nQuelle: dpa via Handelsblatt, „Eisvogel oder Maria Callas – EZB zeigt neue Euro-Banknoten“ (14.12.2026).\n\n#rätsel #findedenfehler #euro #banknoten #quiz #shorts",
+  "yt_tags": ["Rätsel", "Finde den Fehler", "Euro", "neue Euro-Scheine", "Banknoten", "EZB", "Eisvogel", "Beethoven", "Rechtschreibung", "Quiz", "Shorts", "NullKommaNull"]
+}

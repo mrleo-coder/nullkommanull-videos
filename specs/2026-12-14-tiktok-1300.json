@@ -1,0 +1,12 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": ["🏠 WOHNUNG MIETEN?", "3 WICHTIGE WÖRTER", "FINDE DEN FEHLER!"],
+  "levels": [
+    {"word": "Vermieter", "odd": "Vermiter", "at": 17},
+    {"word": "Nebenkosten", "odd": "Nebenkossten", "at": 38},
+    {"word": "Kaution", "odd": "Kauzion", "at": 2}
+  ],
+  "cta": "Wohnst du zur Miete? 🏠",
+  "tiktok_caption": "Wohnungs-Quiz 🏠 Heute bekommt Justizministerin Hubig Reformvorschläge der Mietrechtskommission – ein großes Thema in Deutschland! Wir lernen: der Vermieter, die Nebenkosten, die Kaution. Findest du alle 3 Fehler? Wohnst du zur Miete? #deutschlernen #learngerman #deutsch #wortschatz #quiz #wohnung"
+}
