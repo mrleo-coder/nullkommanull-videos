@@ -646,5 +646,39 @@
     "format": "story",
     "topic": "Sami und das Referat (A2–B1; das Referat, erreichen, aufgeben) – 115 Jahre Amundsen am Südpol",
     "hook": "Mini-Story Referat Südpol"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Weiße Weihnachten 2026 (6-mal seit 1900, zuletzt 2010; 1 cm an 3 Tagen; Köln 3,3 %, Berlin 6,7 %, München 13,8 %; DWD-Trend 14.12.)",
+    "hook": "Wie viele weiße Weihnachten hatte ganz Deutschland seit 1900?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "60. Todestag Walt Disney (Trickfilm, Freizeitpark, Schneewittchen)",
+    "hook": "Walt Disney – heute vor 60 Jahren gestorben – 3 Wörter, 3 Fehler",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Diego wartet auf Schnee (A2–B1; enttäuscht, die Schneekugel, schütteln) – weiße Weihnachten",
+    "hook": "Mini-Story Schneekugel"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Krankenkassen-Wörter (Beitrag, Krankenkasse, Versicherung) – Reformbericht Expertenkommission",
+    "hook": "Neu in Deutschland? Diese 3 Wörter brauchst du"
   }
 ]

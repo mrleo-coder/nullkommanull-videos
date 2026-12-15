@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🩺 NEU IN DEUTSCHLAND?",
+    "DIESE 3 WÖRTER BRAUCHST DU",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {
+      "word": "Beitrag",
+      "odd": "Beitrak",
+      "at": 31
+    },
+    {
+      "word": "Krankenkasse",
+      "odd": "Krankenkase",
+      "at": 12
+    },
+    {
+      "word": "Versicherung",
+      "odd": "Versischerung",
+      "at": 25
+    }
+  ],
+  "cta": "Welches Wort war neu für dich? 🩺",
+  "tiktok_caption": "Krankenkassen-Quiz 🩺 Heute stellt eine Expertenkommission in Berlin neue Reformideen für die Krankenversicherung vor. Wir lernen: der Beitrag, die Krankenkasse, die Versicherung. Findest du alle 3 Fehler? Schreib deine Punkte in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #krankenkasse"
+}

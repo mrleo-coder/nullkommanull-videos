@@ -1,0 +1,41 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "🎬 WALT DISNEY",
+    "HEUTE VOR 60 JAHREN GESTORBEN",
+    "3 WÖRTER – 3 FEHLER!"
+  ],
+  "levels": [
+    {
+      "word": "Trickfilm",
+      "odd": "Trikfilm",
+      "at": 22
+    },
+    {
+      "word": "Freizeitpark",
+      "odd": "Freizeitpack",
+      "at": 7
+    },
+    {
+      "word": "Schneewittchen",
+      "odd": "Schneewitchen",
+      "at": 29
+    }
+  ],
+  "cta": "Dein liebster Trickfilm? 🎬",
+  "yt_title": "Walt Disney: Findest du alle 3 Fehler? 🎬 Rätsel #shorts",
+  "yt_description": "Heute vor 60 Jahren, am 15. Dezember 1966, starb Walt Disney. Er gewann 22 Oscars bei 59 Nominierungen. 1937 feierte sein Film „Schneewittchen und die sieben Zwerge“ Premiere, 1955 öffnete Disneyland. Passend dazu das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Was ist dein liebster Trickfilm? Schreib's in die Kommentare!\n\nQuelle: Wikipedia, „Walt Disney“. Dieses Video steht in keiner Verbindung zu The Walt Disney Company.\n\n#rätsel #findedenfehler #waltdisney #trickfilm #quiz #shorts",
+  "yt_tags": [
+    "Rätsel",
+    "Finde den Fehler",
+    "Walt Disney",
+    "Trickfilm",
+    "Schneewittchen",
+    "Heute vor 60 Jahren",
+    "Rechtschreibung",
+    "Quiz",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}
