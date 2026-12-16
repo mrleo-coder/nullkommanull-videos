@@ -1,0 +1,46 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Ab heute: Führerschein auf dem Handy!",
+  "badge": "HEUTE NEU",
+  "outroTitle": "DAS BRAUCHST DU",
+  "sentences": [
+    "Plastikkarte vergessen? Ab *heute* kann dein *Handy* der Führerschein sein!",
+    "Er steckt in der *i-Kfz-App*, kostenlos vom Kraftfahrt-Bundesamt.",
+    "Aber Vorsicht, es gibt *drei Haken*.",
+    "Erstens: Er gilt nur in *Deutschland*. Im Ausland brauchst du weiter die *Karte*.",
+    "Zweitens: Das *Passfoto* fehlt noch. Also *Ausweis* oder Reisepass mitnehmen!",
+    "Drittens: *Akku leer* bei der Kontrolle? Dann gilt der Führerschein als *nicht dabei*.",
+    "Pflicht ist das Ganze *nicht*. Deine Karte bleibt gültig."
+  ],
+  "vocab": [
+    {
+      "de": "i-Kfz-App",
+      "hint": "kostenlos, ab iOS 17 oder Android 12"
+    },
+    {
+      "de": "Online-Ausweis",
+      "hint": "aktiviert, mit 6-stelliger PIN"
+    },
+    {
+      "de": "Handy mit NFC",
+      "hint": "zum Auslesen des Ausweises"
+    }
+  ],
+  "question": "Karte oder Handy – was nimmst DU?",
+  "yt_title": "Ab heute: Führerschein auf dem Handy – 3 Haken! 🚗📱 #shorts",
+  "yt_description": "Ab heute, 16. Dezember 2026, gibt es den digitalen Führerschein in Deutschland – in der kostenlosen i-Kfz-App des Kraftfahrt-Bundesamts. Du brauchst ein NFC-fähiges Smartphone (mindestens iOS 17 oder Android 12) und einen Personalausweis mit aktivierter Online-Ausweisfunktion samt 6-stelliger PIN. Manche Geräte werden nicht unterstützt.\n\nDie 3 Haken:\n1. Er gilt vorerst nur in Deutschland – im Ausland brauchst du weiter die Karte.\n2. Das Passfoto fehlt zum Start noch – deshalb laut ADAC Personalausweis oder Reisepass mitführen.\n3. Ist der Akku bei einer Kontrolle leer, gilt der Führerschein als nicht mitgeführt.\n\nDie Nutzung ist freiwillig, der Kartenführerschein bleibt gültig. Karte oder Handy – was nimmst du? Schreib's in die Kommentare!\n\nQuellen: netzwelt.de (Dezember 2026); Yahoo Nachrichten mit Angaben von ADAC und KBA (16.12.2026); news.de (16.12.2026).\n\n#führerschein #digitalerführerschein #auto #handy #wusstestdu #shorts",
+  "yt_tags": [
+    "Digitaler Führerschein",
+    "Führerschein",
+    "i-Kfz-App",
+    "Führerschein Handy",
+    "Auto",
+    "Verkehrskontrolle",
+    "ADAC",
+    "Neu ab heute",
+    "Wusstest du",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}

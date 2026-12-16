@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🚗 AUTOFAHREN IN DEUTSCHLAND",
+    "KENNST DU DIESE 3 WÖRTER?",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {
+      "word": "Fahrschule",
+      "odd": "Fahrschuhle",
+      "at": 8
+    },
+    {
+      "word": "Kennzeichen",
+      "odd": "Kenzeichen",
+      "at": 19
+    },
+    {
+      "word": "Führerschein",
+      "odd": "Führerschien",
+      "at": 28
+    }
+  ],
+  "cta": "Hast du einen Führerschein? 🚗",
+  "tiktok_caption": "Führerschein-Quiz 🚗 Ab heute gibt es in Deutschland den digitalen Führerschein auf dem Handy! Wir lernen: die Fahrschule, das Kennzeichen, der Führerschein. Findest du alle 3 Fehler? Schreib deine Punkte in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #führerschein"
+}

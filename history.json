@@ -680,5 +680,39 @@
     "format": "fehler",
     "topic": "Krankenkassen-Wörter (Beitrag, Krankenkasse, Versicherung) – Reformbericht Expertenkommission",
     "hook": "Neu in Deutschland? Diese 3 Wörter brauchst du"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Digitaler Führerschein startet heute (i-Kfz-App, KBA, nur Deutschland, Passfoto fehlt → Ausweis mitführen, Akku leer = nicht dabei, freiwillig, iOS 17/Android 12)",
+    "hook": "Ab heute: Führerschein auf dem Handy – 3 Haken",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "80. Geburtstag Benny Andersson/ABBA (Ohrwurm, Komponist, Akkordeon)",
+    "hook": "ABBA-Star wird heute 80 – welches Wort klingt falsch?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Führerschein-Wörter (Fahrschule, Kennzeichen, Führerschein) – Start digitaler Führerschein",
+    "hook": "Autofahren in Deutschland – kennst du diese 3 Wörter?"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Yara und der Ohrwurm (A2–B1; die Weihnachtsfeier, mitsingen, der Ohrwurm) – ABBA/Benny 80",
+    "hook": "Mini-Story Ohrwurm"
   }
 ]
