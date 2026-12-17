@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🥔 ESSEN AN HEILIGABEND",
+    "WAS ESSEN DIE DEUTSCHEN?",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {
+      "word": "Würstchen",
+      "odd": "Würtschen",
+      "at": 25
+    },
+    {
+      "word": "Heiligabend",
+      "odd": "Heiligabent",
+      "at": 11
+    },
+    {
+      "word": "Kartoffelsalat",
+      "odd": "Kartofelsalat",
+      "at": 34
+    }
+  ],
+  "cta": "Was isst du an Heiligabend? 🍽️",
+  "tiktok_caption": "Essens-Quiz 🥔🌭 Der Klassiker an Heiligabend in Deutschland: Würstchen mit Kartoffelsalat! In einer kaufDA-Umfrage nennen ihn 31 % der Befragten. Wir lernen: das Würstchen, der Heiligabend, der Kartoffelsalat. Findest du alle 3 Fehler? Was isst du an Heiligabend? Schreib es in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #weihnachten"
+}

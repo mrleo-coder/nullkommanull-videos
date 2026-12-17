@@ -1,0 +1,42 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "✈️ 12 SEKUNDEN",
+    "SO KURZ WAR DER ERSTE MOTORFLUG",
+    "DU HAST NUR 6!"
+  ],
+  "levels": [
+    {
+      "word": "Propeller",
+      "odd": "Propeler",
+      "at": 13
+    },
+    {
+      "word": "Flugzeug",
+      "odd": "Flugzueg",
+      "at": 30
+    },
+    {
+      "word": "Tragfläche",
+      "odd": "Tragfäche",
+      "at": 21
+    }
+  ],
+  "cta": "Fliegst du gern? ✈️",
+  "yt_title": "Der erste Motorflug: 12 Sekunden! Findest du die 3 Fehler? ✈️ #shorts",
+  "yt_description": "Heute vor 123 Jahren, am 17. Dezember 1903, flog Orville Wright in Kitty Hawk (North Carolina) mit dem motorisierten „Flyer“: rund 12 Sekunden und etwa 37 Meter weit. Am selben Tag folgten drei weitere Flüge, der letzte ging über 250 Meter. Passend dazu das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Fliegst du gern? Schreib's in die Kommentare!\n\nQuelle: Planet Wissen, „Flugpioniere Wright“.\n\n#rätsel #findedenfehler #flugzeug #geschichte #quiz #shorts",
+  "yt_tags": [
+    "Rätsel",
+    "Finde den Fehler",
+    "Flugzeug",
+    "Brüder Wright",
+    "Erster Motorflug",
+    "17. Dezember",
+    "Geschichte",
+    "Rechtschreibung",
+    "Quiz",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}

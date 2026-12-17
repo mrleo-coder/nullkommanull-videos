@@ -714,5 +714,39 @@
     "format": "story",
     "topic": "Yara und der Ohrwurm (A2–B1; die Weihnachtsfeier, mitsingen, der Ohrwurm) – ABBA/Benny 80",
     "hook": "Mini-Story Ohrwurm"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "ADAC-Stauprognose Weihnachten 2026 (Fr 18./Sa 19. + Mi 23.12. schlimm; So 20./Mo 21./24./25. ruhig)",
+    "hook": "Morgen droht Stau: Fahr NICHT an diesen Tagen",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "123 Jahre erster Motorflug Brüder Wright (Propeller, Flugzeug, Tragfläche) – 12 Sekunden, 37 m",
+    "hook": "12 Sekunden – so kurz war der erste Motorflug. Du hast nur 6!",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Heiligabend-Essen (Würstchen, Heiligabend, Kartoffelsalat) – kaufDA-Umfrage 31 %",
+    "hook": "Was essen die Deutschen an Heiligabend? Finde den Fehler"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Emre steht im Stau (A2–B1; losfahren, im Stau stehen, sich verspäten) – Weihnachts-Reiseverkehr",
+    "hook": "Mini-Story Stau"
   }
 ]
