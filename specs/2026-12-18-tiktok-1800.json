@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🍿 KINO-WÖRTER",
+    "SPIELBERG WIRD HEUTE 80",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {
+      "word": "Popcorn",
+      "odd": "Popkorn",
+      "at": 22
+    },
+    {
+      "word": "Eintrittskarte",
+      "odd": "Eintritskarte",
+      "at": 9
+    },
+    {
+      "word": "Leinwand",
+      "odd": "Leinwant",
+      "at": 36
+    }
+  ],
+  "cta": "Was schaust du am liebsten im Kino? 🎬",
+  "tiktok_caption": "Kino-Quiz 🍿🎬 Steven Spielberg („Der Weiße Hai“, „E.T.“, „Jurassic Park“) wird heute 80! Passend dazu lernen wir: das Popcorn, die Eintrittskarte, die Leinwand. Findest du alle 3 Fehler? Welchen Film hast du zuletzt im Kino gesehen? Schreib es in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #kino"
+}

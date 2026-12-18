@@ -748,5 +748,39 @@
     "format": "story",
     "topic": "Emre steht im Stau (A2–B1; losfahren, im Stau stehen, sich verspäten) – Weihnachts-Reiseverkehr",
     "hook": "Mini-Story Stau"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "80. Geburtstag Steven Spielberg (Haifisch, Außerirdischer, Dinosaurier)",
+    "hook": "Spielberg wird heute 80 – Hai · E.T. · Dinos – finde die 3 Fehler",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "134 Jahre Nussknacker-Premiere (18.12.1892 Mariinski St. Petersburg; Vorlage E.T.A. Hoffmann 1816; gemischte Kritiken; Celesta geheim, Zuckerfee)",
+    "hook": "Heute vor 134 Jahren: Der Nussknacker – und die Kritiker?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Mila sieht den Nussknacker (A2–B1; die Aufführung, klatschen, sich verbeugen) – 134 J. Nussknacker, Ferienbeginn",
+    "hook": "Mini-Story Ballett"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Kino-Wörter (Popcorn, Eintrittskarte, Leinwand) – Spielberg 80",
+    "hook": "Kino-Wörter – Spielberg wird heute 80 – finde den Fehler"
   }
 ]
