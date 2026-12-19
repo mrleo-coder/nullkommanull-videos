@@ -782,5 +782,39 @@
     "format": "fehler",
     "topic": "Kino-Wörter (Popcorn, Eintrittskarte, Leinwand) – Spielberg 80",
     "hook": "Kino-Wörter – Spielberg wird heute 80 – finde den Fehler"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "183 Jahre „A Christmas Carol“ (19.12.1843; Dickens in Geldnot, ~6 Wochen geschrieben, Druck selbst bezahlt, 6000 Exemplare bis Heiligabend ausverkauft, ~50 Verfilmungen, Muppets, Humbug)",
+    "hook": "Pleite – und dann schrieb er DIE Weihnachtsgeschichte",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Topspiel RB Leipzig–BVB 18:30, letzter Spieltag 2026 (Tabellenführer, Spitzenspiel, Schiedsrichter) – BVB 30, Bayern 29",
+    "hook": "Heute 18:30: Leipzig – BVB – schaffst du alle 3 Level?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Weihnachtsgeschichte-Wörter (Gespenst, Geizhals, Weihnachtsgeschichte) – 183 J. A Christmas Carol",
+    "hook": "Weihnachts-Klassiker – heute vor 183 Jahren – finde den Fehler"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Ben kauft das letzte Geschenk (A2–B1; das Gedränge, umtauschen, der Kassenbon) – letzter Samstag vor Weihnachten",
+    "hook": "Mini-Story Last-Minute-Geschenk"
   }
 ]

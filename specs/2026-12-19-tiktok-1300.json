@@ -1,0 +1,16 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "👻 WEIHNACHTS-KLASSIKER",
+    "HEUTE VOR 183 JAHREN",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {"word": "Gespenst", "odd": "Gespennst", "at": 20},
+    {"word": "Geizhals", "odd": "Geitzhals", "at": 8},
+    {"word": "Weihnachtsgeschichte", "odd": "Weinachtsgeschichte", "at": 33}
+  ],
+  "cta": "Kennst du die Geschichte von Scrooge? 👻",
+  "tiktok_caption": "Wörter-Quiz 👻📖 Heute vor 183 Jahren (19.12.1843) erschien „A Christmas Carol“ von Charles Dickens – die Geschichte vom Geizhals Scrooge und drei Geistern. Wir lernen: das Gespenst, der Geizhals, die Weihnachtsgeschichte. Findest du alle 3 Fehler? Kennst du die Geschichte? Schreib es in die Kommentare! #deutschlernen #learngerman #deutsch #wortschatz #quiz #weihnachten"
+}
