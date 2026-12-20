@@ -1,0 +1,26 @@
+{
+  "type": "story",
+  "channel": "youtube",
+  "title": "Morgen ist der kürzeste Tag – aber die Abende werden schon länger?!",
+  "badge": "WUSSTEST DU?",
+  "outroTitle": "KURZ GEMERKT",
+  "sentences": [
+    "Morgen, am *21. Dezember*, ist der kürzeste Tag des Jahres.",
+    "Um *21:50 Uhr* ist Wintersonnenwende – danach werden die Tage wieder länger.",
+    "In Hamburg ist die Sonne morgen nur etwa *siebeneinhalb Stunden* zu sehen, in München fast *achteinhalb*.",
+    "Jetzt kommt der Trick: Die Abende werden *schon seit über einer Woche* wieder heller!",
+    "Den frühesten Sonnenuntergang hatte Berlin am *13. Dezember* – um *15:52 Uhr*.",
+    "Dafür werden die Morgen *noch dunkler*: Der späteste Sonnenaufgang kommt in Berlin erst am *30. Dezember*.",
+    "Schuld ist die *Zeitgleichung*: Wegen der schiefen Erdachse und der ovalen Erdbahn wandert der Sonnenmittag auf der Uhr nach hinten.",
+    "Also: Der kürzeste Tag ist *nicht* der Tag mit dem frühesten Sonnenuntergang."
+  ],
+  "vocab": [
+    {"de": "21.12., 21:50 Uhr", "hint": "Wintersonnenwende 2026"},
+    {"de": "13.12.", "hint": "frühester Sonnenuntergang in Berlin (15:52)"},
+    {"de": "30.12.", "hint": "spätester Sonnenaufgang in Berlin (8:17)"}
+  ],
+  "question": "Bist du Team Morgen oder Team Abend?",
+  "yt_title": "Kürzester Tag morgen – aber die Abende werden SCHON länger?! 🌅 #shorts",
+  "yt_description": "Am 21. Dezember 2026 um 21:50 Uhr (MEZ) ist Wintersonnenwende – der kürzeste Tag des Jahres. In Hamburg steht die Sonne dann nur etwa 7,5 Stunden über dem Horizont, in München fast 8,5 Stunden. Überraschend: Der früheste Sonnenuntergang war schon um den 12./13. Dezember (Berlin: 13.12., 15:52 Uhr), der späteste Sonnenaufgang kommt erst am 30. Dezember (Berlin: 8:17 Uhr). Der Grund ist die Zeitgleichung – eine Folge der geneigten Erdachse und der elliptischen Erdbahn.\n\nBist du Team Morgen oder Team Abend? Schreib's in die Kommentare!\n\nQuelle: leinetal24.de, „Kürzester Tag des Jahres 2026: Das steckt hinter dem Phänomen der Wintersonnenwende“ (16.12.2026).\n\n#wintersonnenwende #wusstestdu #fakten #winter #astronomie #shorts",
+  "yt_tags": ["Wintersonnenwende", "kürzester Tag", "längste Nacht", "Sonnenuntergang", "Zeitgleichung", "Winteranfang", "Wusstest du", "Fakten", "Shorts", "NullKommaNull"]
+}
