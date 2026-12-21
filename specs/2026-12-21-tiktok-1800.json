@@ -1,0 +1,28 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "📮 LETZTER TAG FÜR WEIHNACHTSPOST",
+    "3 WÖRTER FÜR DIE POST",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {
+      "word": "Briefmarke",
+      "odd": "Briefmarcke",
+      "at": 13
+    },
+    {
+      "word": "Empfänger",
+      "odd": "Emfpänger",
+      "at": 28
+    },
+    {
+      "word": "Briefkasten",
+      "odd": "Briefkassten",
+      "at": 19
+    }
+  ],
+  "cta": "Schreibst DU noch Weihnachtskarten? 💬",
+  "tiktok_caption": "Wörter-Quiz 📮 Heute, am 21. Dezember, ist der letzte empfohlene Tag für Briefe, Karten und normale Pakete mit Deutsche Post und DHL, damit sie bis Heiligabend ankommen. Wir lernen: die Briefmarke (klebt auf dem Brief), der Empfänger (bekommt den Brief), der Briefkasten (dort wirfst du den Brief ein). Findest du alle 3 Fehler? Schreibst du noch Weihnachtskarten? #deutschlernen #learngerman #deutsch #wortschatz #quiz #weihnachtspost"
+}

@@ -850,5 +850,39 @@
     "format": "story",
     "topic": "Jonas und der Wecker (A2–B1; die Weihnachtsferien, der Wecker, ausschlafen) – Ferienbeginn HH u. a. 21.12., kürzester Tag",
     "hook": "Mini-Story Ferien/Wecker"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "113 Jahre erstes Kreuzworträtsel (21.12.1913, Arthur Wynne, New York World, Raute, 31 Fragen, FUN; Word-Cross → Cross-Word durch Setzfehler; DE 1925 Berliner Illustrierte)",
+    "hook": "Ein Druckfehler gab diesem Rätsel seinen Namen",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Darts-WM 2. Runde, Schindler–Sedlacek 20:15 (Wurfpfeil, Dartscheibe, Weltmeister)",
+    "hook": "Darts-WM heute Abend – triffst du alle 3 Fehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Leyla und die Rauhnächte (A2–B1; die Bettwäsche, die Rauhnächte, der Aberglaube) – Beginn je nach Region 21.12.",
+    "hook": "Mini-Story Rauhnächte"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Post-Wörter (Briefmarke, Empfänger, Briefkasten) – 21.12. letzter empfohlener Tag Weihnachtspost Dt. Post/DHL",
+    "hook": "Letzter Tag für Weihnachtspost – finde den Fehler"
   }
 ]
