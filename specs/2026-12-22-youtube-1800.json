@@ -1,0 +1,40 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "🛒 AB FREITAG: 3 TAGE ZU",
+    "SUPERMARKT-QUIZ",
+    "FINDEST DU ALLE 3 FEHLER?"
+  ],
+  "levels": [
+    {
+      "word": "Einkaufswagen",
+      "odd": "Einkaufswagne",
+      "at": 17
+    },
+    {
+      "word": "Ladenschluss",
+      "odd": "Ladenschlus",
+      "at": 6
+    },
+    {
+      "word": "Pfandflasche",
+      "odd": "Pfanflasche",
+      "at": 34
+    }
+  ],
+  "cta": "Wann kaufst DU für Weihnachten ein? 🛒",
+  "yt_title": "Ab Freitag 3 Tage zu! 🛒 Findest du alle 3 Fehler in 6 Sekunden? #shorts",
+  "yt_description": "Heiligabend 2026 fällt auf einen Donnerstag. Danach bleiben die Supermärkte drei Tage zu: Freitag (1. Weihnachtstag), Samstag (2. Weihnachtstag) und Sonntag. Erst am Montag, 28. Dezember, öffnen sie wieder. Am 24. Dezember haben die meisten Märkte nur vormittags geöffnet – spätestens um 14 Uhr ist meist Schluss, die genauen Zeiten unterscheiden sich je nach Kette, Filiale und Bundesland.\n\nDazu das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Schreib dein Ergebnis in die Kommentare!\n\nQuelle: inside-digital.de („Weihnachten 2026: Drei Tage zu – wann Aldi, Lidl & Co. öffnen“).\n\n#weihnachten #supermarkt #rätsel #findedenfehler #quiz #shorts",
+  "yt_tags": [
+    "Supermarkt",
+    "Heiligabend",
+    "Öffnungszeiten",
+    "Weihnachten 2026",
+    "Rätsel",
+    "Finde den Fehler",
+    "Quiz",
+    "Shorts",
+    "NullKommaNull"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🎻 HEUTE VOR 218 JAHREN: BEETHOVENS 5.",
+    "3 WÖRTER FÜR MUSIK",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {"word": "Orchester", "odd": "Orchestre", "at": 22},
+    {"word": "Klavier", "odd": "Klafier", "at": 9},
+    {"word": "Konzert", "odd": "Konzerd", "at": 30}
+  ],
+  "cta": "Welche Musik hörst DU gern? 💬",
+  "tiktok_caption": "Wörter-Quiz 🎻 Heute vor 218 Jahren, am 22. Dezember 1808, hat Wien zum ersten Mal Beethovens 5. Sinfonie gehört – in einem Konzert, das rund vier Stunden dauerte. Wir lernen: das Orchester (viele Musiker spielen zusammen), das Klavier (Instrument mit schwarzen und weißen Tasten), das Konzert (Musik live hören). Findest du alle 3 Fehler? Welche Musik hörst du gern? #deutschlernen #learngerman #deutsch #wortschatz #quiz #beethoven"
+}

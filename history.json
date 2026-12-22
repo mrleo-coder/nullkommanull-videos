@@ -884,5 +884,39 @@
     "format": "fehler",
     "topic": "Post-Wörter (Briefmarke, Empfänger, Briefkasten) – 21.12. letzter empfohlener Tag Weihnachtspost Dt. Post/DHL",
     "hook": "Letzter Tag für Weihnachtspost – finde den Fehler"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "218 Jahre Beethoven-Akademie 22.12.1808 (Theater an der Wien, ~4 h, bitterkalt, Amateure, Lampenfieber, Chorfantasie abgebrochen/neu begonnen; Premiere 5. + 6. Sinfonie)",
+    "hook": "Das berühmteste Konzert der Welt war ein Chaos",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Supermärkte ab Fr 25.12. drei Tage zu, Heiligabend bis spätestens ~14 Uhr (Einkaufswagen, Ladenschluss, Pfandflasche)",
+    "hook": "Ab Freitag: 3 Tage zu – findest du alle 3 Fehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Musik-Wörter (Orchester, Klavier, Konzert) – 218 J. Beethovens 5. Sinfonie",
+    "hook": "Heute vor 218 Jahren: Beethovens 5. – finde den Fehler"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Hanna und die drei Tage (A2–B1; der Ladenschluss, die Schlange, der Vorrat) – Läden 25.–27.12. zu",
+    "hook": "Mini-Story Ladenschluss Weihnachten"
   }
 ]
