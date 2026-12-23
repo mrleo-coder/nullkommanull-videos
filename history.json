@@ -1,922 +1,956 @@
 [
-  {
-    "date": "2026-11-25",
-    "channel": "test",
-    "format": "fehler",
-    "topic": "Brötchen/Fahrrad/Gemüse"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Weihnachtswörter (Glühwein, Schneemann, Plätzchen)",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Black Friday Fake-Rabatte",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Alltagswörter (Bahnhof, Fahrkarte, Rechnung)"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Der erste Tag beim Bäcker (A2)"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "5 Fakten Nürnberger Christkindlesmarkt (Eröffnung heute)",
-    "hook": "Heute öffnet er: 5 Fakten",
-    "yt_video_id": "j2S60oLcaOw"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Fußballwörter (Abseits, Elfmeter, Torwart)",
-    "hook": "Freitagsspiel! Findest du den Tippfehler?",
-    "yt_video_id": "f1Li9Fp0E5g"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Mein erster Weihnachtsmarkt (A2–B1)",
-    "hook": "Mini-Story Weihnachtsmarkt"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Winterkleidung (Mütze, Handschuh, Winterjacke)",
-    "hook": "Es wird kalt – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Geschichte Adventskranz (Wichern 1839, Wagenrad, 24 Kerzen) – 1. Advent morgen",
-    "hook": "Der erste Adventskranz war ein Wagenrad",
-    "yt_video_id": "1RQE7Pio5pk"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Plätzchen (Zimtstern, Spekulatius, Pfeffernuss)",
-    "hook": "Back-Samstag! Findest du den Tippfehler?",
-    "yt_video_id": "WlRmw2UjuNM"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Adventswörter (Kerze, Geschenk, Tannenbaum)",
-    "hook": "Morgen ist Advent – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Kofi und der Adventskranz (A2–B1)",
-    "hook": "Mini-Story Adventskranz"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Geschichte Adventskalender (1900 München, Gerhard Lang, 1926 Schokolade)",
-    "hook": "Der erste Adventskalender hatte keine Türchen",
-    "yt_video_id": "FIa9e50pHOw"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Krimiwörter (Alibi, Kommissar, Zeuge)",
-    "hook": "Sonntagskrimi! Findest du den Tippfehler?",
-    "yt_video_id": "KSkVYz6GeCo"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Amira und das Glatteis (A2–B1)",
-    "hook": "Mini-Story Glatteis"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Shopping-Wörter (Angebot, Gutschein, Warenkorb) – Cyber Monday",
-    "hook": "Morgen ist Cyber Monday – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Bahn-Fahrplan 2027 ab 13.12. (Sprinter Hamburg–München, Frecciarossa Rom, Baustelle Berlin–Hannover)",
-    "hook": "Neuer Bahn-Fahrplan: Das ändert sich",
-    "yt_video_id": "Epc5TFcJwwU"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Jugendwörter 2026 (Peak, Crashout, Ragebait)",
-    "hook": "Nur für Gen Z? Findest du den Tippfehler?",
-    "yt_video_id": "toox7H82sPM"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Nikolaus-Wörter (Mandarine, Stiefel, Nikolaus)",
-    "hook": "Bald ist Nikolaus – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Oma und das Jugendwort Ragebait (A2–B1)",
-    "hook": "Mini-Story Jugendwort"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Das ändert sich im Dezember (Google Fotos 30 Tage, Weihnachtspost 21.12., ARD-Sender, Tankrabatt-Ende, Deutschlandticket 66,80 €)",
-    "hook": "Dezember: Das ändert sich jetzt",
-    "yt_video_id": "CNU9_WgozrE"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "DFB-Pokal-Achtelfinale Hertha–Bayern (Pokal, Halbzeit, Achtelfinale)",
-    "hook": "Heute Pokalabend – wo versteckt sich der Fehler?",
-    "yt_video_id": "5GlQSO5c7Qg"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Mina und das Weihnachtspaket (A2–B1)",
-    "hook": "Mini-Story Weihnachtspaket"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Monatsnamen (Dezember, Januar, Februar)",
-    "hook": "Heute ist Dezember – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Barbarazweige zum Barbaratag 4.12. (Legende, Kältereiz/Tiefkühlfach, Glück)",
-    "hook": "Dieser Zweig blüht an Weihnachten",
-    "yt_video_id": "SQf5VkszYME"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Spielzeug-Wörter (Puzzle, Kuscheltier, Spielzeug) – PK Spielwarenbranche Nürnberg",
-    "hook": "Wunschzettel-Zeit! Findest du den Tippfehler?",
-    "yt_video_id": "tecQVMOiYU4"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Erkältungswörter (Husten, Schnupfen, Fieber)",
-    "hook": "Erkältungszeit – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Ana und die Barbarazweige (A2–B1)",
-    "hook": "Mini-Story Barbarazweige"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Erste SMS der Welt (3.12.1992, Merry Christmas, Papworth, Computer, 160 Zeichen)",
-    "hook": "Die erste SMS hatte nur 2 Wörter",
-    "yt_video_id": "p2KrQvE3G0o"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Frostwörter (Eiszapfen, Raureif, Eisregen) – Frost zum 2. Advent",
-    "hook": "Frost-Alarm! Findest du den Tippfehler?",
-    "yt_video_id": "l99fuaxqHjQ"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Malik und der Nikolausstiefel (A2–B1)",
-    "hook": "Mini-Story Nikolausstiefel"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Handy-Wörter (Nachricht, Akku, Handy) – 34 Jahre SMS",
-    "hook": "Die erste SMS: 1992 – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Ultranet: erste Nord-Süd-Stromautobahn geht in Betrieb (340 km, Hybridleitung, 2000 MW)",
-    "hook": "Deutschlands erste Stromautobahn geht heute ans Netz",
-    "yt_video_id": "6aHGIlKvlj0"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Freitagsspiel Bayern–Paderborn (Heimsieg, Flutlicht, Aufsteiger)",
-    "hook": "Freitagsspiel! Findest du den Tippfehler?",
-    "yt_video_id": "SzGlyjNWmSo"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Strom-Wörter (Steckdose, Ladekabel, Glühbirne) – Ultranet",
-    "hook": "Neue Stromautobahn – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Sofia und das Wichteln (A2–B1)",
-    "hook": "Mini-Story Wichteln"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Nikolaus-Bauernregeln & Kalenderreform 1582 (Lostag, 16.12. nach altem Kalender, DWD-Prognose)",
-    "hook": "Nikolaus war früher 10 Tage später",
-    "yt_video_id": "iQuRCc9f4_w"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Wetten, dass..? mit Kaulitz aus Halle (Wettkönig, Saalwette, Außenwette)",
-    "hook": "Heute: Wetten, dass..? Findest du den Tippfehler?",
-    "yt_video_id": "vN9DJsJP874"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Lena und die Bauernregel (A2–B1)",
-    "hook": "Mini-Story Bauernregel"
-  },
-  {
-    "date": "2026-12-05",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Fernseh-Wörter (Sendung, Zuschauer, Fernseher) – Wetten, dass..?",
-    "hook": "Samstagabend-TV – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-06",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "YouTube-Rückblick 2026 Deutschland (Top-Trends WM, Michael Jackson, Katseye, Squishy, GTA 6; Creator Arda Saatçi 600 km)",
-    "hook": "Das war DAS YouTube-Thema 2026",
-    "yt_video_id": "wEtPDHjxXE8"
-  },
-  {
-    "date": "2026-12-06",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Biathlon-Weltcup Hochfilzen, Staffeln (Staffel, Strafrunde, Gewehr)",
-    "hook": "Biathlon in Hochfilzen – findest du den Tippfehler?",
-    "yt_video_id": "ICHOOmPgIvI"
-  },
-  {
-    "date": "2026-12-06",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Jonas und sein YouTube-Rückblick (A2–B1)",
-    "hook": "Mini-Story Jahresrückblick"
-  },
-  {
-    "date": "2026-12-06",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Wintersport-Wörter (Schlitten, Schneeball, Langlauf) – Kälte im Anmarsch",
-    "hook": "Bald kommt die Kälte – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-07",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Weihnachtsferien 2026/27 (zuerst HH, SH, MV, ST, SL am 21.12.; Bayern 24.12.; Hessen bis 12.01.; KMK)",
-    "hook": "Wer hat zuerst Weihnachtsferien?",
-    "yt_video_id": "weUKOvqGoe8"
-  },
-  {
-    "date": "2026-12-07",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Wetter-Achterbahn: erst Regen, dann Frost (Schauer, Graupel, Dauerfrost)",
-    "hook": "Erst Regen, dann Frost – findest du den Tippfehler?",
-    "yt_video_id": "gaLucRCyFk0"
-  },
-  {
-    "date": "2026-12-07",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Schul-Wörter (Zeugnis, Schulhof, Pause) – in 2 Wochen Ferien",
-    "hook": "In 2 Wochen Ferien – welches Wort ist falsch?"
-  },
-  {
-    "date": "2026-12-07",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Paul und der Wetterbericht (A2–B1)",
-    "hook": "Mini-Story Wetterbericht"
-  },
-  {
-    "date": "2026-12-08",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Wasserverbrauch DE zur UN-Wasserkonferenz Abu Dhabi (121 L/Tag 2023, 147 L 1990, 36 % Bad, 27 % Toilette, 4 % Essen/Trinken; 2,1 Mrd. ohne sicheres Trinkwasser)",
-    "hook": "Wie viel Wasser verbrauchst du?",
-    "yt_video_id": "UQcz22ID5a4"
-  },
-  {
-    "date": "2026-12-08",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Champions League Bayern–Slavia Prag, Man Utd–Leipzig (Ligaphase, Henkelpott, Torjäger)",
-    "hook": "Champions-League-Abend – nur 1 % sehen den Fehler",
-    "yt_video_id": "RR45MkIe7M8"
-  },
-  {
-    "date": "2026-12-08",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Elif und der Fußballabend (A2–B1)",
-    "hook": "Mini-Story Fußballabend"
-  },
-  {
-    "date": "2026-12-08",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Bad-Wörter (Dusche, Wasserhahn, Waschbecken) – UN-Wasserkonferenz",
-    "hook": "Wasser-Quiz – finde das falsche Wort"
-  },
-  {
-    "date": "2026-12-09",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Organspende: Bundestag stimmt über Widerspruchslösung ab (985 Spender 2025, 8.199 Warteliste, 11 vs. Spanien 48 pro Mio., 2020 gescheitert, 254 Abgeordnete)",
-    "hook": "Organspende: Heute entscheidet der Bundestag",
-    "yt_video_id": "vC8YMsfP5dY"
-  },
-  {
-    "date": "2026-12-09",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "EU-Autopaket/Verbrenner-Aus (Tankstelle, Autobahn, Elektroauto)",
-    "hook": "Verbrenner-Aus? Findest du alle 3 Fehler?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-09",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Bundestag-Wörter (Gesetz, Abstimmung, Abgeordnete) – Organspende-Abstimmung",
-    "hook": "Heute stimmt der Bundestag ab – finde den Fehler"
-  },
-  {
-    "date": "2026-12-09",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Nora und das Elektroauto (A2–B1)",
-    "hook": "Mini-Story Elektroauto"
-  },
-  {
-    "date": "2026-12-10",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Nobelpreisverleihung heute: Hegemann & Nagel (DE) + Deisseroth, Optogenetik, Grünalge Chlamydomonas, 16 Uhr Stockholm, Nobel †10.12.1896, 12 Mio. SEK",
-    "hook": "Eine Alge bringt zwei Deutschen den Nobelpreis",
-    "yt_video_id": "G7dBSRIn3-k"
-  },
-  {
-    "date": "2026-12-10",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Erkältungswelle (Taschentuch, Halsschmerzen, Kamillentee) – RKI 6,5 Mio. ARE/Woche",
-    "hook": "Erkältungswelle – nur 1 % finden alle 3 Fehler",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-10",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Tim meldet sich krank (A2–B1; sich krankmelden, Termin, Krankschreibung)",
-    "hook": "Mini-Story Krankmeldung"
-  },
-  {
-    "date": "2026-12-10",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Nobelpreis-Wörter (Forschung, Wissenschaft, Auszeichnung)",
-    "hook": "Heute ist Nobelpreis-Tag – finde den Fehler"
-  },
-  {
-    "date": "2026-12-11",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Google-Jahresrückblick 2026 DE (Suchtrends: 1 Fußball-WM, 2 Buckelwal Timmy, 7 Meme 67; Was macht der Wal?, Darf man Salz streuen?, Warum Diesel teurer?)",
-    "hook": "Platz 2 ist ein Wal: Danach hat Deutschland 2026 gegoogelt",
-    "yt_video_id": "KD8p8xt9W5Q"
-  },
-  {
-    "date": "2026-12-11",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Freitagsspiel HSV–Schalke, 13. Spieltag (Kopfball, Mannschaft, Nachspielzeit)",
-    "hook": "HSV vs. Schalke – 3 Level, schaffst du alle?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-11",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Murat und die 12-Uhr-Regel (A2–B1; volltanken, Zapfsäule, abschaffen) – Bundestag stimmt über Abschaffung ab",
-    "hook": "Mini-Story 12-Uhr-Regel"
-  },
-  {
-    "date": "2026-12-11",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Google-Wörter (Suchmaschine, Buckelwal, Rückblick) – Google-Jahresrückblick",
-    "hook": "Deutschland hat gegoogelt – finde den Fehler"
-  },
-  {
-    "date": "2026-12-12",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Heute vor 125 Jahren: Marconi, erstes Funksignal über den Atlantik (12.12.1901, Poldhu/Cornwall → Signal Hill/Neufundland, Morse-S, Drachen-Antenne, Ionosphäre)",
-    "hook": "Die erste Funknachricht war nur ein Buchstabe",
-    "yt_video_id": "bpvhoftoxM8"
-  },
-  {
-    "date": "2026-12-12",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Weihnachtsbaum-Wochenende vor 3. Advent (Lichterkette, Tannennadel, Nordmanntanne) – 25–33 €/m",
-    "hook": "Zeit für den Baum! Dein Auge gegen die Uhr",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-12",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Wetter-Wörter (Schneeregen, Nebel, Regenschirm) – Schneeregen/Glätte am Samstag",
-    "hook": "Schnee oder Regen? Wetter-Wörter – finde den Fehler"
-  },
-  {
-    "date": "2026-12-12",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Lina und der neue Fahrplan (A2–B1; der Fahrplan, die Verbindung, umsteigen) – Fahrplanwechsel 13.12., D-Ticket 66,80 €",
-    "hook": "Mini-Story Fahrplanwechsel"
-  },
-  {
-    "date": "2026-12-13",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Luciatag 13.12. (Lichterkrone, Safranbrötchen, Prozession) – Schweden, julianischer Kalender",
-    "hook": "Heute ist Luciatag – 3 Wörter, 3 Fehler",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-13",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Geminiden-Höhepunkt (Nacht 13./14.12., bis 150/h, real. 50–80, Asteroid Phaethon 1983, 35 km/s, IMO-Maximum 14.12. ~15 Uhr)",
-    "hook": "Heute Nacht regnet es Sternschnuppen",
-    "yt_video_id": "6ENLrAmBkqk"
-  },
-  {
-    "date": "2026-12-13",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Jana und die Sternschnuppen (A2–B1; die Sternschnuppe, sich warm anziehen, sich etwas wünschen) – Geminiden",
-    "hook": "Mini-Story Sternschnuppen"
-  },
-  {
-    "date": "2026-12-13",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Geschenke-Wörter (Wunschzettel, Geschenkpapier, Schleife) – 3. Advent, noch 11 Tage",
-    "hook": "Noch 11 Tage bis Heiligabend – finde den Fehler"
-  },
-  {
-    "date": "2026-12-14",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Heute vor 115 Jahren: Amundsen am Südpol (14.12.1911, 5 Männer, 52 Hunde, 1400 km, Tagebuch 15.12., Scott 35 Tage später, 20 km vor Depot, Framheim)",
-    "hook": "Zwei Teams, ein Ziel – nur einer kommt lebend zurück",
-    "yt_video_id": "Wpslz1HkF6w"
-  },
-  {
-    "date": "2026-12-14",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Neue Euro-Banknoten-Design, Lagarde 17:30 (Eisvogel, Weißstorch, Beethoven) – 10 Entwürfe, fast 10 Mio. Stimmen",
-    "hook": "Neue Euro-Scheine! Eisvogel oder Beethoven?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-14",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Wohnungs-Wörter (Vermieter, Nebenkosten, Kaution) – Mietrechtskommission übergibt Vorschläge an Hubig",
-    "hook": "Wohnung mieten? 3 wichtige Wörter – finde den Fehler"
-  },
-  {
-    "date": "2026-12-14",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Sami und das Referat (A2–B1; das Referat, erreichen, aufgeben) – 115 Jahre Amundsen am Südpol",
-    "hook": "Mini-Story Referat Südpol"
-  },
-  {
-    "date": "2026-12-15",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Weiße Weihnachten 2026 (6-mal seit 1900, zuletzt 2010; 1 cm an 3 Tagen; Köln 3,3 %, Berlin 6,7 %, München 13,8 %; DWD-Trend 14.12.)",
-    "hook": "Wie viele weiße Weihnachten hatte ganz Deutschland seit 1900?",
-    "yt_video_id": "uF4ciP2Z_1o"
-  },
-  {
-    "date": "2026-12-15",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "60. Todestag Walt Disney (Trickfilm, Freizeitpark, Schneewittchen)",
-    "hook": "Walt Disney – heute vor 60 Jahren gestorben – 3 Wörter, 3 Fehler",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-15",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Diego wartet auf Schnee (A2–B1; enttäuscht, die Schneekugel, schütteln) – weiße Weihnachten",
-    "hook": "Mini-Story Schneekugel"
-  },
-  {
-    "date": "2026-12-15",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Krankenkassen-Wörter (Beitrag, Krankenkasse, Versicherung) – Reformbericht Expertenkommission",
-    "hook": "Neu in Deutschland? Diese 3 Wörter brauchst du"
-  },
-  {
-    "date": "2026-12-16",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Digitaler Führerschein startet heute (i-Kfz-App, KBA, nur Deutschland, Passfoto fehlt → Ausweis mitführen, Akku leer = nicht dabei, freiwillig, iOS 17/Android 12)",
-    "hook": "Ab heute: Führerschein auf dem Handy – 3 Haken",
-    "yt_video_id": "te7mGqU2-NI"
-  },
-  {
-    "date": "2026-12-16",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "80. Geburtstag Benny Andersson/ABBA (Ohrwurm, Komponist, Akkordeon)",
-    "hook": "ABBA-Star wird heute 80 – welches Wort klingt falsch?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-16",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Führerschein-Wörter (Fahrschule, Kennzeichen, Führerschein) – Start digitaler Führerschein",
-    "hook": "Autofahren in Deutschland – kennst du diese 3 Wörter?"
-  },
-  {
-    "date": "2026-12-16",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Yara und der Ohrwurm (A2–B1; die Weihnachtsfeier, mitsingen, der Ohrwurm) – ABBA/Benny 80",
-    "hook": "Mini-Story Ohrwurm"
-  },
-  {
-    "date": "2026-12-17",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "ADAC-Stauprognose Weihnachten 2026 (Fr 18./Sa 19. + Mi 23.12. schlimm; So 20./Mo 21./24./25. ruhig)",
-    "hook": "Morgen droht Stau: Fahr NICHT an diesen Tagen",
-    "yt_video_id": "UbK-KheMg0c"
-  },
-  {
-    "date": "2026-12-17",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "123 Jahre erster Motorflug Brüder Wright (Propeller, Flugzeug, Tragfläche) – 12 Sekunden, 37 m",
-    "hook": "12 Sekunden – so kurz war der erste Motorflug. Du hast nur 6!",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-17",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Heiligabend-Essen (Würstchen, Heiligabend, Kartoffelsalat) – kaufDA-Umfrage 31 %",
-    "hook": "Was essen die Deutschen an Heiligabend? Finde den Fehler"
-  },
-  {
-    "date": "2026-12-17",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Emre steht im Stau (A2–B1; losfahren, im Stau stehen, sich verspäten) – Weihnachts-Reiseverkehr",
-    "hook": "Mini-Story Stau"
-  },
-  {
-    "date": "2026-12-18",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "80. Geburtstag Steven Spielberg (Haifisch, Außerirdischer, Dinosaurier)",
-    "hook": "Spielberg wird heute 80 – Hai · E.T. · Dinos – finde die 3 Fehler",
-    "yt_video_id": "IifCZATVW7A"
-  },
-  {
-    "date": "2026-12-18",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "134 Jahre Nussknacker-Premiere (18.12.1892 Mariinski St. Petersburg; Vorlage E.T.A. Hoffmann 1816; gemischte Kritiken; Celesta geheim, Zuckerfee)",
-    "hook": "Heute vor 134 Jahren: Der Nussknacker – und die Kritiker?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-18",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Mila sieht den Nussknacker (A2–B1; die Aufführung, klatschen, sich verbeugen) – 134 J. Nussknacker, Ferienbeginn",
-    "hook": "Mini-Story Ballett"
-  },
-  {
-    "date": "2026-12-18",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Kino-Wörter (Popcorn, Eintrittskarte, Leinwand) – Spielberg 80",
-    "hook": "Kino-Wörter – Spielberg wird heute 80 – finde den Fehler"
-  },
-  {
-    "date": "2026-12-19",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "183 Jahre „A Christmas Carol“ (19.12.1843; Dickens in Geldnot, ~6 Wochen geschrieben, Druck selbst bezahlt, 6000 Exemplare bis Heiligabend ausverkauft, ~50 Verfilmungen, Muppets, Humbug)",
-    "hook": "Pleite – und dann schrieb er DIE Weihnachtsgeschichte",
-    "yt_video_id": "9ncsL2IrGFw"
-  },
-  {
-    "date": "2026-12-19",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Topspiel RB Leipzig–BVB 18:30, letzter Spieltag 2026 (Tabellenführer, Spitzenspiel, Schiedsrichter) – BVB 30, Bayern 29",
-    "hook": "Heute 18:30: Leipzig – BVB – schaffst du alle 3 Level?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-19",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Weihnachtsgeschichte-Wörter (Gespenst, Geizhals, Weihnachtsgeschichte) – 183 J. A Christmas Carol",
-    "hook": "Weihnachts-Klassiker – heute vor 183 Jahren – finde den Fehler"
-  },
-  {
-    "date": "2026-12-19",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Ben kauft das letzte Geschenk (A2–B1; das Gedränge, umtauschen, der Kassenbon) – letzter Samstag vor Weihnachten",
-    "hook": "Mini-Story Last-Minute-Geschenk"
-  },
-  {
-    "date": "2026-12-20",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "Wintersonnenwende 21.12.2026 21:50 MEZ – Abende schon länger (frühester Sonnenuntergang Berlin 13.12. 15:52, spätester Aufgang 30.12. 8:17; Zeitgleichung; HH 7,5 h, München 8,5 h)",
-    "hook": "Morgen ist der kürzeste Tag – aber die Abende werden schon länger?!",
-    "yt_video_id": "1VPs7jB07Dw"
-  },
-  {
-    "date": "2026-12-20",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "75 Jahre erster Atomstrom EBR-I Idaho 20.12.1951 (Kernkraftwerk, Elektrizität, Reaktor) – 4 × 200-W-Glühbirnen",
-    "hook": "Heute vor 75 Jahren: erster Atomstrom der Welt – findest du alle 3 Fehler?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-20",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Wort des Jahres 2026 (Anpassungskrise, Niedrigwasser, Gesamtkunstwerk) – GfdS 11.12.",
-    "hook": "Wort des Jahres 2026 – finde den Fehler"
-  },
-  {
-    "date": "2026-12-20",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Jonas und der Wecker (A2–B1; die Weihnachtsferien, der Wecker, ausschlafen) – Ferienbeginn HH u. a. 21.12., kürzester Tag",
-    "hook": "Mini-Story Ferien/Wecker"
-  },
-  {
-    "date": "2026-12-21",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "113 Jahre erstes Kreuzworträtsel (21.12.1913, Arthur Wynne, New York World, Raute, 31 Fragen, FUN; Word-Cross → Cross-Word durch Setzfehler; DE 1925 Berliner Illustrierte)",
-    "hook": "Ein Druckfehler gab diesem Rätsel seinen Namen",
-    "yt_video_id": "JpcWMoI5I2U"
-  },
-  {
-    "date": "2026-12-21",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Darts-WM 2. Runde, Schindler–Sedlacek 20:15 (Wurfpfeil, Dartscheibe, Weltmeister)",
-    "hook": "Darts-WM heute Abend – triffst du alle 3 Fehler?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-21",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Leyla und die Rauhnächte (A2–B1; die Bettwäsche, die Rauhnächte, der Aberglaube) – Beginn je nach Region 21.12.",
-    "hook": "Mini-Story Rauhnächte"
-  },
-  {
-    "date": "2026-12-21",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Post-Wörter (Briefmarke, Empfänger, Briefkasten) – 21.12. letzter empfohlener Tag Weihnachtspost Dt. Post/DHL",
-    "hook": "Letzter Tag für Weihnachtspost – finde den Fehler"
-  },
-  {
-    "date": "2026-12-22",
-    "slot": "13:00",
-    "channel": "youtube",
-    "format": "story",
-    "topic": "218 Jahre Beethoven-Akademie 22.12.1808 (Theater an der Wien, ~4 h, bitterkalt, Amateure, Lampenfieber, Chorfantasie abgebrochen/neu begonnen; Premiere 5. + 6. Sinfonie)",
-    "hook": "Das berühmteste Konzert der Welt war ein Chaos",
-    "yt_video_id": "KYbGjNjxhvY"
-  },
-  {
-    "date": "2026-12-22",
-    "slot": "18:00",
-    "channel": "youtube",
-    "format": "fehler",
-    "topic": "Supermärkte ab Fr 25.12. drei Tage zu, Heiligabend bis spätestens ~14 Uhr (Einkaufswagen, Ladenschluss, Pfandflasche)",
-    "hook": "Ab Freitag: 3 Tage zu – findest du alle 3 Fehler?",
-    "yt_video_id": null
-  },
-  {
-    "date": "2026-12-22",
-    "slot": "13:00",
-    "channel": "tiktok",
-    "format": "fehler",
-    "topic": "Musik-Wörter (Orchester, Klavier, Konzert) – 218 J. Beethovens 5. Sinfonie",
-    "hook": "Heute vor 218 Jahren: Beethovens 5. – finde den Fehler"
-  },
-  {
-    "date": "2026-12-22",
-    "slot": "18:00",
-    "channel": "tiktok",
-    "format": "story",
-    "topic": "Hanna und die drei Tage (A2–B1; der Ladenschluss, die Schlange, der Vorrat) – Läden 25.–27.12. zu",
-    "hook": "Mini-Story Ladenschluss Weihnachten"
-  }
+ {
+  "date": "2026-11-25",
+  "channel": "test",
+  "format": "fehler",
+  "topic": "Brötchen/Fahrrad/Gemüse"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Weihnachtswörter (Glühwein, Schneemann, Plätzchen)",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Black Friday Fake-Rabatte",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Alltagswörter (Bahnhof, Fahrkarte, Rechnung)"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Der erste Tag beim Bäcker (A2)"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "5 Fakten Nürnberger Christkindlesmarkt (Eröffnung heute)",
+  "hook": "Heute öffnet er: 5 Fakten",
+  "yt_video_id": "j2S60oLcaOw"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Fußballwörter (Abseits, Elfmeter, Torwart)",
+  "hook": "Freitagsspiel! Findest du den Tippfehler?",
+  "yt_video_id": "f1Li9Fp0E5g"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Mein erster Weihnachtsmarkt (A2–B1)",
+  "hook": "Mini-Story Weihnachtsmarkt"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Winterkleidung (Mütze, Handschuh, Winterjacke)",
+  "hook": "Es wird kalt – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Geschichte Adventskranz (Wichern 1839, Wagenrad, 24 Kerzen) – 1. Advent morgen",
+  "hook": "Der erste Adventskranz war ein Wagenrad",
+  "yt_video_id": "1RQE7Pio5pk"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Plätzchen (Zimtstern, Spekulatius, Pfeffernuss)",
+  "hook": "Back-Samstag! Findest du den Tippfehler?",
+  "yt_video_id": "WlRmw2UjuNM"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Adventswörter (Kerze, Geschenk, Tannenbaum)",
+  "hook": "Morgen ist Advent – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Kofi und der Adventskranz (A2–B1)",
+  "hook": "Mini-Story Adventskranz"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Geschichte Adventskalender (1900 München, Gerhard Lang, 1926 Schokolade)",
+  "hook": "Der erste Adventskalender hatte keine Türchen",
+  "yt_video_id": "FIa9e50pHOw"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Krimiwörter (Alibi, Kommissar, Zeuge)",
+  "hook": "Sonntagskrimi! Findest du den Tippfehler?",
+  "yt_video_id": "KSkVYz6GeCo"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Amira und das Glatteis (A2–B1)",
+  "hook": "Mini-Story Glatteis"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Shopping-Wörter (Angebot, Gutschein, Warenkorb) – Cyber Monday",
+  "hook": "Morgen ist Cyber Monday – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Bahn-Fahrplan 2027 ab 13.12. (Sprinter Hamburg–München, Frecciarossa Rom, Baustelle Berlin–Hannover)",
+  "hook": "Neuer Bahn-Fahrplan: Das ändert sich",
+  "yt_video_id": "Epc5TFcJwwU"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Jugendwörter 2026 (Peak, Crashout, Ragebait)",
+  "hook": "Nur für Gen Z? Findest du den Tippfehler?",
+  "yt_video_id": "toox7H82sPM"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Nikolaus-Wörter (Mandarine, Stiefel, Nikolaus)",
+  "hook": "Bald ist Nikolaus – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Oma und das Jugendwort Ragebait (A2–B1)",
+  "hook": "Mini-Story Jugendwort"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Das ändert sich im Dezember (Google Fotos 30 Tage, Weihnachtspost 21.12., ARD-Sender, Tankrabatt-Ende, Deutschlandticket 66,80 €)",
+  "hook": "Dezember: Das ändert sich jetzt",
+  "yt_video_id": "CNU9_WgozrE"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "DFB-Pokal-Achtelfinale Hertha–Bayern (Pokal, Halbzeit, Achtelfinale)",
+  "hook": "Heute Pokalabend – wo versteckt sich der Fehler?",
+  "yt_video_id": "5GlQSO5c7Qg"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Mina und das Weihnachtspaket (A2–B1)",
+  "hook": "Mini-Story Weihnachtspaket"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Monatsnamen (Dezember, Januar, Februar)",
+  "hook": "Heute ist Dezember – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Barbarazweige zum Barbaratag 4.12. (Legende, Kältereiz/Tiefkühlfach, Glück)",
+  "hook": "Dieser Zweig blüht an Weihnachten",
+  "yt_video_id": "SQf5VkszYME"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Spielzeug-Wörter (Puzzle, Kuscheltier, Spielzeug) – PK Spielwarenbranche Nürnberg",
+  "hook": "Wunschzettel-Zeit! Findest du den Tippfehler?",
+  "yt_video_id": "tecQVMOiYU4"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Erkältungswörter (Husten, Schnupfen, Fieber)",
+  "hook": "Erkältungszeit – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Ana und die Barbarazweige (A2–B1)",
+  "hook": "Mini-Story Barbarazweige"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Erste SMS der Welt (3.12.1992, Merry Christmas, Papworth, Computer, 160 Zeichen)",
+  "hook": "Die erste SMS hatte nur 2 Wörter",
+  "yt_video_id": "p2KrQvE3G0o"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Frostwörter (Eiszapfen, Raureif, Eisregen) – Frost zum 2. Advent",
+  "hook": "Frost-Alarm! Findest du den Tippfehler?",
+  "yt_video_id": "l99fuaxqHjQ"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Malik und der Nikolausstiefel (A2–B1)",
+  "hook": "Mini-Story Nikolausstiefel"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Handy-Wörter (Nachricht, Akku, Handy) – 34 Jahre SMS",
+  "hook": "Die erste SMS: 1992 – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Ultranet: erste Nord-Süd-Stromautobahn geht in Betrieb (340 km, Hybridleitung, 2000 MW)",
+  "hook": "Deutschlands erste Stromautobahn geht heute ans Netz",
+  "yt_video_id": "6aHGIlKvlj0"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Freitagsspiel Bayern–Paderborn (Heimsieg, Flutlicht, Aufsteiger)",
+  "hook": "Freitagsspiel! Findest du den Tippfehler?",
+  "yt_video_id": "SzGlyjNWmSo"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Strom-Wörter (Steckdose, Ladekabel, Glühbirne) – Ultranet",
+  "hook": "Neue Stromautobahn – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Sofia und das Wichteln (A2–B1)",
+  "hook": "Mini-Story Wichteln"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Nikolaus-Bauernregeln & Kalenderreform 1582 (Lostag, 16.12. nach altem Kalender, DWD-Prognose)",
+  "hook": "Nikolaus war früher 10 Tage später",
+  "yt_video_id": "iQuRCc9f4_w"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Wetten, dass..? mit Kaulitz aus Halle (Wettkönig, Saalwette, Außenwette)",
+  "hook": "Heute: Wetten, dass..? Findest du den Tippfehler?",
+  "yt_video_id": "vN9DJsJP874"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Lena und die Bauernregel (A2–B1)",
+  "hook": "Mini-Story Bauernregel"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Fernseh-Wörter (Sendung, Zuschauer, Fernseher) – Wetten, dass..?",
+  "hook": "Samstagabend-TV – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "YouTube-Rückblick 2026 Deutschland (Top-Trends WM, Michael Jackson, Katseye, Squishy, GTA 6; Creator Arda Saatçi 600 km)",
+  "hook": "Das war DAS YouTube-Thema 2026",
+  "yt_video_id": "wEtPDHjxXE8"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Biathlon-Weltcup Hochfilzen, Staffeln (Staffel, Strafrunde, Gewehr)",
+  "hook": "Biathlon in Hochfilzen – findest du den Tippfehler?",
+  "yt_video_id": "ICHOOmPgIvI"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Jonas und sein YouTube-Rückblick (A2–B1)",
+  "hook": "Mini-Story Jahresrückblick"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Wintersport-Wörter (Schlitten, Schneeball, Langlauf) – Kälte im Anmarsch",
+  "hook": "Bald kommt die Kälte – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Weihnachtsferien 2026/27 (zuerst HH, SH, MV, ST, SL am 21.12.; Bayern 24.12.; Hessen bis 12.01.; KMK)",
+  "hook": "Wer hat zuerst Weihnachtsferien?",
+  "yt_video_id": "weUKOvqGoe8"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Wetter-Achterbahn: erst Regen, dann Frost (Schauer, Graupel, Dauerfrost)",
+  "hook": "Erst Regen, dann Frost – findest du den Tippfehler?",
+  "yt_video_id": "gaLucRCyFk0"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Schul-Wörter (Zeugnis, Schulhof, Pause) – in 2 Wochen Ferien",
+  "hook": "In 2 Wochen Ferien – welches Wort ist falsch?"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Paul und der Wetterbericht (A2–B1)",
+  "hook": "Mini-Story Wetterbericht"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Wasserverbrauch DE zur UN-Wasserkonferenz Abu Dhabi (121 L/Tag 2023, 147 L 1990, 36 % Bad, 27 % Toilette, 4 % Essen/Trinken; 2,1 Mrd. ohne sicheres Trinkwasser)",
+  "hook": "Wie viel Wasser verbrauchst du?",
+  "yt_video_id": "UQcz22ID5a4"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Champions League Bayern–Slavia Prag, Man Utd–Leipzig (Ligaphase, Henkelpott, Torjäger)",
+  "hook": "Champions-League-Abend – nur 1 % sehen den Fehler",
+  "yt_video_id": "RR45MkIe7M8"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Elif und der Fußballabend (A2–B1)",
+  "hook": "Mini-Story Fußballabend"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Bad-Wörter (Dusche, Wasserhahn, Waschbecken) – UN-Wasserkonferenz",
+  "hook": "Wasser-Quiz – finde das falsche Wort"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Organspende: Bundestag stimmt über Widerspruchslösung ab (985 Spender 2025, 8.199 Warteliste, 11 vs. Spanien 48 pro Mio., 2020 gescheitert, 254 Abgeordnete)",
+  "hook": "Organspende: Heute entscheidet der Bundestag",
+  "yt_video_id": "vC8YMsfP5dY"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "EU-Autopaket/Verbrenner-Aus (Tankstelle, Autobahn, Elektroauto)",
+  "hook": "Verbrenner-Aus? Findest du alle 3 Fehler?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Bundestag-Wörter (Gesetz, Abstimmung, Abgeordnete) – Organspende-Abstimmung",
+  "hook": "Heute stimmt der Bundestag ab – finde den Fehler"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Nora und das Elektroauto (A2–B1)",
+  "hook": "Mini-Story Elektroauto"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Nobelpreisverleihung heute: Hegemann & Nagel (DE) + Deisseroth, Optogenetik, Grünalge Chlamydomonas, 16 Uhr Stockholm, Nobel †10.12.1896, 12 Mio. SEK",
+  "hook": "Eine Alge bringt zwei Deutschen den Nobelpreis",
+  "yt_video_id": "G7dBSRIn3-k"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Erkältungswelle (Taschentuch, Halsschmerzen, Kamillentee) – RKI 6,5 Mio. ARE/Woche",
+  "hook": "Erkältungswelle – nur 1 % finden alle 3 Fehler",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Tim meldet sich krank (A2–B1; sich krankmelden, Termin, Krankschreibung)",
+  "hook": "Mini-Story Krankmeldung"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Nobelpreis-Wörter (Forschung, Wissenschaft, Auszeichnung)",
+  "hook": "Heute ist Nobelpreis-Tag – finde den Fehler"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Google-Jahresrückblick 2026 DE (Suchtrends: 1 Fußball-WM, 2 Buckelwal Timmy, 7 Meme 67; Was macht der Wal?, Darf man Salz streuen?, Warum Diesel teurer?)",
+  "hook": "Platz 2 ist ein Wal: Danach hat Deutschland 2026 gegoogelt",
+  "yt_video_id": "KD8p8xt9W5Q"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Freitagsspiel HSV–Schalke, 13. Spieltag (Kopfball, Mannschaft, Nachspielzeit)",
+  "hook": "HSV vs. Schalke – 3 Level, schaffst du alle?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Murat und die 12-Uhr-Regel (A2–B1; volltanken, Zapfsäule, abschaffen) – Bundestag stimmt über Abschaffung ab",
+  "hook": "Mini-Story 12-Uhr-Regel"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Google-Wörter (Suchmaschine, Buckelwal, Rückblick) – Google-Jahresrückblick",
+  "hook": "Deutschland hat gegoogelt – finde den Fehler"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Heute vor 125 Jahren: Marconi, erstes Funksignal über den Atlantik (12.12.1901, Poldhu/Cornwall → Signal Hill/Neufundland, Morse-S, Drachen-Antenne, Ionosphäre)",
+  "hook": "Die erste Funknachricht war nur ein Buchstabe",
+  "yt_video_id": "bpvhoftoxM8"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Weihnachtsbaum-Wochenende vor 3. Advent (Lichterkette, Tannennadel, Nordmanntanne) – 25–33 €/m",
+  "hook": "Zeit für den Baum! Dein Auge gegen die Uhr",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Wetter-Wörter (Schneeregen, Nebel, Regenschirm) – Schneeregen/Glätte am Samstag",
+  "hook": "Schnee oder Regen? Wetter-Wörter – finde den Fehler"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Lina und der neue Fahrplan (A2–B1; der Fahrplan, die Verbindung, umsteigen) – Fahrplanwechsel 13.12., D-Ticket 66,80 €",
+  "hook": "Mini-Story Fahrplanwechsel"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Luciatag 13.12. (Lichterkrone, Safranbrötchen, Prozession) – Schweden, julianischer Kalender",
+  "hook": "Heute ist Luciatag – 3 Wörter, 3 Fehler",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Geminiden-Höhepunkt (Nacht 13./14.12., bis 150/h, real. 50–80, Asteroid Phaethon 1983, 35 km/s, IMO-Maximum 14.12. ~15 Uhr)",
+  "hook": "Heute Nacht regnet es Sternschnuppen",
+  "yt_video_id": "6ENLrAmBkqk"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Jana und die Sternschnuppen (A2–B1; die Sternschnuppe, sich warm anziehen, sich etwas wünschen) – Geminiden",
+  "hook": "Mini-Story Sternschnuppen"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Geschenke-Wörter (Wunschzettel, Geschenkpapier, Schleife) – 3. Advent, noch 11 Tage",
+  "hook": "Noch 11 Tage bis Heiligabend – finde den Fehler"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Heute vor 115 Jahren: Amundsen am Südpol (14.12.1911, 5 Männer, 52 Hunde, 1400 km, Tagebuch 15.12., Scott 35 Tage später, 20 km vor Depot, Framheim)",
+  "hook": "Zwei Teams, ein Ziel – nur einer kommt lebend zurück",
+  "yt_video_id": "Wpslz1HkF6w"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Neue Euro-Banknoten-Design, Lagarde 17:30 (Eisvogel, Weißstorch, Beethoven) – 10 Entwürfe, fast 10 Mio. Stimmen",
+  "hook": "Neue Euro-Scheine! Eisvogel oder Beethoven?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Wohnungs-Wörter (Vermieter, Nebenkosten, Kaution) – Mietrechtskommission übergibt Vorschläge an Hubig",
+  "hook": "Wohnung mieten? 3 wichtige Wörter – finde den Fehler"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Sami und das Referat (A2–B1; das Referat, erreichen, aufgeben) – 115 Jahre Amundsen am Südpol",
+  "hook": "Mini-Story Referat Südpol"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Weiße Weihnachten 2026 (6-mal seit 1900, zuletzt 2010; 1 cm an 3 Tagen; Köln 3,3 %, Berlin 6,7 %, München 13,8 %; DWD-Trend 14.12.)",
+  "hook": "Wie viele weiße Weihnachten hatte ganz Deutschland seit 1900?",
+  "yt_video_id": "uF4ciP2Z_1o"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "60. Todestag Walt Disney (Trickfilm, Freizeitpark, Schneewittchen)",
+  "hook": "Walt Disney – heute vor 60 Jahren gestorben – 3 Wörter, 3 Fehler",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Diego wartet auf Schnee (A2–B1; enttäuscht, die Schneekugel, schütteln) – weiße Weihnachten",
+  "hook": "Mini-Story Schneekugel"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Krankenkassen-Wörter (Beitrag, Krankenkasse, Versicherung) – Reformbericht Expertenkommission",
+  "hook": "Neu in Deutschland? Diese 3 Wörter brauchst du"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Digitaler Führerschein startet heute (i-Kfz-App, KBA, nur Deutschland, Passfoto fehlt → Ausweis mitführen, Akku leer = nicht dabei, freiwillig, iOS 17/Android 12)",
+  "hook": "Ab heute: Führerschein auf dem Handy – 3 Haken",
+  "yt_video_id": "te7mGqU2-NI"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "80. Geburtstag Benny Andersson/ABBA (Ohrwurm, Komponist, Akkordeon)",
+  "hook": "ABBA-Star wird heute 80 – welches Wort klingt falsch?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Führerschein-Wörter (Fahrschule, Kennzeichen, Führerschein) – Start digitaler Führerschein",
+  "hook": "Autofahren in Deutschland – kennst du diese 3 Wörter?"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Yara und der Ohrwurm (A2–B1; die Weihnachtsfeier, mitsingen, der Ohrwurm) – ABBA/Benny 80",
+  "hook": "Mini-Story Ohrwurm"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "ADAC-Stauprognose Weihnachten 2026 (Fr 18./Sa 19. + Mi 23.12. schlimm; So 20./Mo 21./24./25. ruhig)",
+  "hook": "Morgen droht Stau: Fahr NICHT an diesen Tagen",
+  "yt_video_id": "UbK-KheMg0c"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "123 Jahre erster Motorflug Brüder Wright (Propeller, Flugzeug, Tragfläche) – 12 Sekunden, 37 m",
+  "hook": "12 Sekunden – so kurz war der erste Motorflug. Du hast nur 6!",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Heiligabend-Essen (Würstchen, Heiligabend, Kartoffelsalat) – kaufDA-Umfrage 31 %",
+  "hook": "Was essen die Deutschen an Heiligabend? Finde den Fehler"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Emre steht im Stau (A2–B1; losfahren, im Stau stehen, sich verspäten) – Weihnachts-Reiseverkehr",
+  "hook": "Mini-Story Stau"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "80. Geburtstag Steven Spielberg (Haifisch, Außerirdischer, Dinosaurier)",
+  "hook": "Spielberg wird heute 80 – Hai · E.T. · Dinos – finde die 3 Fehler",
+  "yt_video_id": "IifCZATVW7A"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "134 Jahre Nussknacker-Premiere (18.12.1892 Mariinski St. Petersburg; Vorlage E.T.A. Hoffmann 1816; gemischte Kritiken; Celesta geheim, Zuckerfee)",
+  "hook": "Heute vor 134 Jahren: Der Nussknacker – und die Kritiker?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Mila sieht den Nussknacker (A2–B1; die Aufführung, klatschen, sich verbeugen) – 134 J. Nussknacker, Ferienbeginn",
+  "hook": "Mini-Story Ballett"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Kino-Wörter (Popcorn, Eintrittskarte, Leinwand) – Spielberg 80",
+  "hook": "Kino-Wörter – Spielberg wird heute 80 – finde den Fehler"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "183 Jahre „A Christmas Carol“ (19.12.1843; Dickens in Geldnot, ~6 Wochen geschrieben, Druck selbst bezahlt, 6000 Exemplare bis Heiligabend ausverkauft, ~50 Verfilmungen, Muppets, Humbug)",
+  "hook": "Pleite – und dann schrieb er DIE Weihnachtsgeschichte",
+  "yt_video_id": "9ncsL2IrGFw"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Topspiel RB Leipzig–BVB 18:30, letzter Spieltag 2026 (Tabellenführer, Spitzenspiel, Schiedsrichter) – BVB 30, Bayern 29",
+  "hook": "Heute 18:30: Leipzig – BVB – schaffst du alle 3 Level?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Weihnachtsgeschichte-Wörter (Gespenst, Geizhals, Weihnachtsgeschichte) – 183 J. A Christmas Carol",
+  "hook": "Weihnachts-Klassiker – heute vor 183 Jahren – finde den Fehler"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Ben kauft das letzte Geschenk (A2–B1; das Gedränge, umtauschen, der Kassenbon) – letzter Samstag vor Weihnachten",
+  "hook": "Mini-Story Last-Minute-Geschenk"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "Wintersonnenwende 21.12.2026 21:50 MEZ – Abende schon länger (frühester Sonnenuntergang Berlin 13.12. 15:52, spätester Aufgang 30.12. 8:17; Zeitgleichung; HH 7,5 h, München 8,5 h)",
+  "hook": "Morgen ist der kürzeste Tag – aber die Abende werden schon länger?!",
+  "yt_video_id": "1VPs7jB07Dw"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "75 Jahre erster Atomstrom EBR-I Idaho 20.12.1951 (Kernkraftwerk, Elektrizität, Reaktor) – 4 × 200-W-Glühbirnen",
+  "hook": "Heute vor 75 Jahren: erster Atomstrom der Welt – findest du alle 3 Fehler?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Wort des Jahres 2026 (Anpassungskrise, Niedrigwasser, Gesamtkunstwerk) – GfdS 11.12.",
+  "hook": "Wort des Jahres 2026 – finde den Fehler"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Jonas und der Wecker (A2–B1; die Weihnachtsferien, der Wecker, ausschlafen) – Ferienbeginn HH u. a. 21.12., kürzester Tag",
+  "hook": "Mini-Story Ferien/Wecker"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "113 Jahre erstes Kreuzworträtsel (21.12.1913, Arthur Wynne, New York World, Raute, 31 Fragen, FUN; Word-Cross → Cross-Word durch Setzfehler; DE 1925 Berliner Illustrierte)",
+  "hook": "Ein Druckfehler gab diesem Rätsel seinen Namen",
+  "yt_video_id": "JpcWMoI5I2U"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Darts-WM 2. Runde, Schindler–Sedlacek 20:15 (Wurfpfeil, Dartscheibe, Weltmeister)",
+  "hook": "Darts-WM heute Abend – triffst du alle 3 Fehler?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Leyla und die Rauhnächte (A2–B1; die Bettwäsche, die Rauhnächte, der Aberglaube) – Beginn je nach Region 21.12.",
+  "hook": "Mini-Story Rauhnächte"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Post-Wörter (Briefmarke, Empfänger, Briefkasten) – 21.12. letzter empfohlener Tag Weihnachtspost Dt. Post/DHL",
+  "hook": "Letzter Tag für Weihnachtspost – finde den Fehler"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "218 Jahre Beethoven-Akademie 22.12.1808 (Theater an der Wien, ~4 h, bitterkalt, Amateure, Lampenfieber, Chorfantasie abgebrochen/neu begonnen; Premiere 5. + 6. Sinfonie)",
+  "hook": "Das berühmteste Konzert der Welt war ein Chaos",
+  "yt_video_id": "KYbGjNjxhvY"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Supermärkte ab Fr 25.12. drei Tage zu, Heiligabend bis spätestens ~14 Uhr (Einkaufswagen, Ladenschluss, Pfandflasche)",
+  "hook": "Ab Freitag: 3 Tage zu – findest du alle 3 Fehler?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Musik-Wörter (Orchester, Klavier, Konzert) – 218 J. Beethovens 5. Sinfonie",
+  "hook": "Heute vor 218 Jahren: Beethovens 5. – finde den Fehler"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Hanna und die drei Tage (A2–B1; der Ladenschluss, die Schlange, der Vorrat) – Läden 25.–27.12. zu",
+  "hook": "Mini-Story Ladenschluss Weihnachten"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "13:00",
+  "channel": "youtube",
+  "format": "fehler",
+  "topic": "Morgen Heiligabend/Bescherung (Bescherung, Weihnachtsgans, Christbaumkugel)",
+  "hook": "Morgen ist Bescherung – findest du alle 3 Fehler?",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "18:00",
+  "channel": "youtube",
+  "format": "story",
+  "topic": "203 Jahre „A Visit from St. Nicholas“ (23.12.1823 Troy Sentinel, anonym; Dunder/Blixem → 1837 Donder/Blixen, Moore genannt → 1844 Blitzen; 8 Rentiere)",
+  "hook": "Zwei von Santas Rentieren haben fast deutsche Namen",
+  "yt_video_id": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "13:00",
+  "channel": "tiktok",
+  "format": "story",
+  "topic": "Kenji und das Weihnachtslied (A2–B1; die Strophe, auswendig, die Gänsehaut) – morgen 208 J. Stille Nacht, Oberndorf 24.12.1818, Gitarre",
+  "hook": "Mini-Story Stille Nacht"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "18:00",
+  "channel": "tiktok",
+  "format": "fehler",
+  "topic": "Weihnachts-Wörter (Rentier, Schornstein, Gedicht) – 203 J. Rentier-Gedicht",
+  "hook": "Heute vor 203 Jahren: das Rentier-Gedicht – finde den Fehler"
+ }
 ]

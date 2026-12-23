@@ -1,0 +1,18 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "🎁 MORGEN IST BESCHERUNG",
+    "HEILIGABEND-QUIZ",
+    "FINDEST DU ALLE 3 FEHLER?"
+  ],
+  "levels": [
+    {"word": "Bescherung", "odd": "Bescherrung", "at": 14},
+    {"word": "Weihnachtsgans", "odd": "Weihnachsgans", "at": 27},
+    {"word": "Christbaumkugel", "odd": "Christbaumkugl", "at": 5}
+  ],
+  "cta": "Wann ist bei DIR Bescherung? 🎁",
+  "yt_title": "Morgen ist Bescherung! 🎁 Findest du alle 3 Fehler in 6 Sekunden? #shorts",
+  "yt_description": "Morgen ist Heiligabend – 2026 fällt der 24. Dezember auf einen Donnerstag. In den meisten Familien in Deutschland gibt es dann am Abend die Bescherung.\n\nBis dahin ein kleines Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Bescherung, Weihnachtsgans, Christbaumkugel – wie viele hast du geschafft? Und wann ist bei dir Bescherung? Schreib's in die Kommentare!\n\n#heiligabend #weihnachten #rätsel #findedenfehler #quiz #shorts",
+  "yt_tags": ["Heiligabend", "Bescherung", "Weihnachten", "Rätsel", "Finde den Fehler", "Quiz", "Rechtschreibung", "Shorts", "NullKommaNull"]
+}
