@@ -1,0 +1,16 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🎄 HEUTE IST HEILIGABEND",
+    "3 WÖRTER FÜR HEUTE ABEND",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {"word": "Christkind", "odd": "Kristkind", "at": 13},
+    {"word": "Krippe", "odd": "Kripe", "at": 26},
+    {"word": "Gottesdienst", "odd": "Gottesdinst", "at": 2}
+  ],
+  "cta": "Wer bringt bei dir die Geschenke? 🎁💬",
+  "tiktok_caption": "Wörter-Quiz 🎄 Heute ist Heiligabend! In vielen Familien in Deutschland bringt heute Abend das Christkind die Geschenke – in anderen der Weihnachtsmann. Wir lernen: das Christkind (bringt in vielen Regionen die Geschenke), die Krippe (Figuren mit Maria, Josef und dem Baby Jesus), der Gottesdienst (die Feier in der Kirche). Findest du alle 3 Fehler? Wer bringt bei dir die Geschenke? #deutschlernen #learngerman #deutsch #wortschatz #quiz #heiligabend #weihnachten"
+}

@@ -952,5 +952,39 @@
     "format": "fehler",
     "topic": "Weihnachts-Wörter (Rentier, Schornstein, Gedicht) – 203 J. Rentier-Gedicht",
     "hook": "Heute vor 203 Jahren: das Rentier-Gedicht – finde den Fehler"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "NORAD-Santa-Tracker: Anruf 1955 Colorado Springs (Sears-Anzeige, Druckfehler oder verwählt unklar; Oberst Harry Shoup, CONAD; heute NORAD verfolgt Santa an Heiligabend)",
+    "hook": "Ein Kind will den Weihnachtsmann anrufen – und landet beim Militär",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "TV-Klassiker an Heiligabend (Haselnuss, Einhorn, Kaiserin) – Aschenbrödel ARD/WDR, Das letzte Einhorn RTL II, Sissi RTL",
+    "hook": "Heute im TV: die Klassiker – findest du alle 3 Fehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Heiligabend-Wörter (Christkind, Krippe, Gottesdienst)",
+    "hook": "Heute ist Heiligabend – finde den Fehler"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Luca und das Lametta (A2–B1; das Lametta, die Tradition, gemütlich) – Loriot Weihnachten bei Hoppenstedts 13:00 ARD",
+    "hook": "Mini-Story Lametta/Loriot"
   }
 ]

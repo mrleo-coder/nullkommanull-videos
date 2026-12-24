@@ -1,0 +1,18 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "📺 HEUTE IM TV: DIE KLASSIKER",
+    "HEILIGABEND-RÄTSEL",
+    "FINDEST DU ALLE 3 FEHLER?"
+  ],
+  "levels": [
+    {"word": "Haselnuss", "odd": "Haselnus", "at": 22},
+    {"word": "Einhorn", "odd": "Einhron", "at": 7},
+    {"word": "Kaiserin", "odd": "Keiserin", "at": 31}
+  ],
+  "cta": "Welcher Film gehört bei DIR zu Heiligabend? 📺",
+  "yt_title": "Aschenbrödel, Einhorn, Sissi 📺 Findest du alle 3 Fehler in 6 Sekunden? #shorts",
+  "yt_description": "Heiligabend ist TV-Klassiker-Zeit: Heute laufen unter anderem \"Drei Haselnüsse für Aschenbrödel\" (11:35 Uhr im Ersten, 20:15 Uhr im WDR), \"Das letzte Einhorn\" (18:25 Uhr, RTL II) und \"Sissi – Die junge Kaiserin\" (20:15 Uhr, RTL) – laut TV-Programm von netzwelt.de, Angaben ohne Gewähr.\n\nDazu ein kleines Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Haselnuss, Einhorn, Kaiserin – wie viele hast du geschafft? Und welcher Film gehört bei dir zu Heiligabend? Schreib's in die Kommentare!\n\n#heiligabend #aschenbrödel #sissi #rätsel #findedenfehler #quiz #shorts",
+  "yt_tags": ["Heiligabend", "Drei Haselnüsse für Aschenbrödel", "Sissi", "Das letzte Einhorn", "Weihnachtsfilme", "Rätsel", "Finde den Fehler", "Quiz", "Shorts", "NullKommaNull"]
+}
