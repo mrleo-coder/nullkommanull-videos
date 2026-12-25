@@ -986,5 +986,39 @@
     "format": "story",
     "topic": "Luca und das Lametta (A2–B1; das Lametta, die Tradition, gemütlich) – Loriot Weihnachten bei Hoppenstedts 13:00 ARD",
     "hook": "Mini-Story Lametta/Loriot"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "13:00",
+    "channel": "youtube",
+    "format": "story",
+    "topic": "Weihnachtsfrieden 1914 (112 J.; Westfront, Kerzenbäume, Stille Nacht, Niemandsland, Fußball mit Mützen-Toren, ~100.000 Soldaten geschätzt)",
+    "hook": "Heute vor 112 Jahren hörten Feinde auf zu schießen – und spielten Fußball",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "18:00",
+    "channel": "youtube",
+    "format": "fehler",
+    "topic": "Grüne Weihnachten 2026 (Pfütze, Gummistiefel, Spaziergang) – DWD 8–13 Grad, Regen",
+    "hook": "Bis 13 Grad zu Weihnachten – findest du alle 3 Fehler?",
+    "yt_video_id": null
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "13:00",
+    "channel": "tiktok",
+    "format": "story",
+    "topic": "Amira und der Spaziergang (A2–B1; satt, der Verdauungsspaziergang, die Pfütze) – 1. Weihnachtstag, mild/nass",
+    "hook": "Mini-Story Verdauungsspaziergang"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "18:00",
+    "channel": "tiktok",
+    "format": "fehler",
+    "topic": "Weihnachtsfrieden-Wörter (Frieden, Soldat, Waffenstillstand) – 112 J. Weihnachtsfrieden 1914",
+    "hook": "Heute vor 112 Jahren: der Weihnachtsfrieden – finde den Fehler"
   }
 ]
