@@ -1,0 +1,18 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "🎁 GESCHENK GEFÄLLT NICHT?",
+    "UMTAUSCH-ZEIT NACH WEIHNACHTEN",
+    "3 LEVEL – SCHAFFST DU ALLE?"
+  ],
+  "levels": [
+    {"word": "Umtausch", "odd": "Umtauch", "at": 22},
+    {"word": "Widerruf", "odd": "Wiederruf", "at": 7},
+    {"word": "Gewährleistung", "odd": "Gewärleistung", "at": 31}
+  ],
+  "cta": "Welches Geschenk tauschst DU um? 🎁💬",
+  "yt_title": "Geschenk gefällt nicht? 🎁 3 Wörter, 3 Fehler – schaffst du alle? #shorts",
+  "yt_description": "Nach Weihnachten wird umgetauscht – aber Achtung: Ein allgemeines gesetzliches Umtauschrecht im Laden gibt es nicht. Viele Händler sind kulant, der Kassenbon hilft. Online gekauft? Dann gilt meist ein 14-tägiges Widerrufsrecht (der Widerruf muss ausdrücklich erklärt werden). Ist etwas kaputt, gilt bei Neuware zwei Jahre Gewährleistung. (Quellen: ZDFheute-Ratgeber, Verbraucherzentrale)\n\nUnd jetzt das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die 6 Sekunden ablaufen? Umtausch, Widerruf, Gewährleistung – wie viele hast du geschafft? Welches Geschenk tauschst du um? Schreib's in die Kommentare!\n\n#umtausch #weihnachten #rätsel #findedenfehler #quiz #verbraucher #shorts",
+  "yt_tags": ["Umtausch", "Geschenke umtauschen", "Weihnachten", "Widerruf", "Gewährleistung", "Rätsel", "Finde den Fehler", "Quiz", "Shorts", "NullKommaNull"]
+}

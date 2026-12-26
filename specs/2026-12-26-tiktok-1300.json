@@ -1,0 +1,16 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🌬️ ERST REGEN, DANN STURM",
+    "WETTER ZUM WOCHENENDE",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {"word": "Sprühregen", "odd": "Sprüregen", "at": 13},
+    {"word": "Sturmböe", "odd": "Sturmbö", "at": 30},
+    {"word": "Polarluft", "odd": "Polaluft", "at": 4}
+  ],
+  "cta": "Wie ist das Wetter bei dir heute? ☔💬",
+  "tiktok_caption": "Wetter-Quiz 🌬️ Heute (2. Weihnachtstag) gibt es laut Wetterdienst 7 bis 13 Grad und örtlich Sprühregen, am Sonntag Sturmböen an der Küste – und zu Silvester kommt vielleicht kalte Polarluft. Wir lernen: der Sprühregen (sehr feiner Regen), die Sturmböe (starker Wind, kurz), die Polarluft (sehr kalte Luft aus dem Norden). Findest du alle 3 Fehler? Wie ist das Wetter bei dir? #deutschlernen #learngerman #deutsch #wortschatz #quiz #wetter #weihnachten #a2"
+}
