@@ -1,0 +1,16 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🎿 SKISPRINGEN",
+    "VIERSCHANZENTOURNEE",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {"word": "Schanze", "odd": "Schanse", "at": 11},
+    {"word": "Wettkampf", "odd": "Wetkampf", "at": 30},
+    {"word": "Sprung", "odd": "Sprunk", "at": 7}
+  ],
+  "cta": "Schaust du Skispringen? 🎿💬",
+  "tiktok_caption": "Wörter-Quiz 🎿 Heute hat in Oberstdorf die 75. Vierschanzentournee begonnen – weiter geht's an Neujahr in Garmisch-Partenkirchen, dann Innsbruck und Bischofshofen. Wir lernen: die Schanze (mit z!), der Wettkampf (mit tt), der Sprung (mit g am Ende). Findest du alle 3 Fehler? Schaust du Skispringen? #deutschlernen #learngerman #deutsch #wortschatz #quiz #rechtschreibung #skispringen #vierschanzentournee"
+}
