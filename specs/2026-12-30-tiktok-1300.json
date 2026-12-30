@@ -1,0 +1,16 @@
+{
+  "type": "fehler",
+  "channel": "tiktok",
+  "hook": [
+    "🎆 MORGEN IST SILVESTER",
+    "3 WICHTIGE WÖRTER",
+    "FINDE DEN FEHLER!"
+  ],
+  "levels": [
+    {"word": "Silvester", "odd": "Sylvester", "at": 14},
+    {"word": "Mitternacht", "odd": "Miternacht", "at": 0},
+    {"word": "Glücksbringer", "odd": "Glücksbrinker", "at": 19}
+  ],
+  "cta": "Was ist dein Glücksbringer? 🍀💬",
+  "tiktok_caption": "Wörter-Quiz 🎆 Morgen ist Silvester! Achtung, typischer Fehler: Das Fest heißt Silvester – mit i, nicht mit y. Wir lernen: Silvester, die Mitternacht (mit tt), der Glücksbringer (mit g). Findest du alle 3 Fehler? Was ist dein Glücksbringer für 2027? #deutschlernen #learngerman #deutsch #wortschatz #quiz #rechtschreibung #silvester #neujahr"
+}

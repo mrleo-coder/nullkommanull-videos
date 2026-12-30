@@ -1,0 +1,18 @@
+{
+  "type": "fehler",
+  "channel": "youtube",
+  "hook": [
+    "🧀 MORGEN IST SILVESTER",
+    "RACLETTE ODER FONDUE?",
+    "FINDEST DU ALLE 3 FEHLER?"
+  ],
+  "levels": [
+    {"word": "Raclette", "odd": "Raklette", "at": 22},
+    {"word": "Fondue", "odd": "Fondü", "at": 9},
+    {"word": "Wachsgießen", "odd": "Wachsgiesen", "at": 26}
+  ],
+  "cta": "Raclette oder Fondue? 🧀💬",
+  "yt_title": "Morgen ist Silvester 🧀 Raclette oder Fondue? Findest du alle 3 Fehler? #shorts",
+  "yt_description": "Morgen ist Silvester – und bei vielen stehen Raclette oder Fondue auf dem Tisch. Danach wird gegossen: Allerdings mit Wachs, denn Bleigieß-Sets dürfen seit 2018 in der EU nicht mehr verkauft werden (Öko-Test). Das Wetter: Der Deutsche Wetterdienst erwartet an Silvester mild 4 bis 10 Grad, nur in höheren Lagen Schnee, an Neujahr in exponierten Lagen stürmische Böen (Berliner Zeitung, 28.12.2026).\n\nUnd jetzt das Rätsel: Findest du in drei Levels das falsch geschriebene Wort, bevor die Zeit abläuft? Raclette, Fondue, Wachsgießen – wie viele hast du geschafft? Und was gibt's bei dir an Silvester: Raclette oder Fondue? Schreib's in die Kommentare!\n\n#silvester #raclette #fondue #rätsel #findedenfehler #quiz #shorts",
+  "yt_tags": ["Silvester", "Raclette", "Fondue", "Wachsgießen", "Silvesteressen", "Rätsel", "Finde den Fehler", "Quiz", "Shorts", "NullKommaNull"]
+}
