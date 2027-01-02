@@ -1,0 +1,31 @@
+{
+ "ptr": 2,
+ "videos": [
+  {
+   "date": "2027-01-02",
+   "game": "football",
+   "codes": [
+    "TR",
+    "GR"
+   ],
+   "seed": 673466,
+   "file": "2027-01-02_1_fussball-duell_tr-gr.mp4"
+  },
+  {
+   "date": "2027-01-02",
+   "game": "marble",
+   "codes": [
+    "CZ",
+    "PT",
+    "DK",
+    "DE",
+    "NL",
+    "GR",
+    "UA",
+    "BE"
+   ],
+   "seed": 960010,
+   "file": "2027-01-02_2_murmelrennen_cz-pt.mp4"
+  }
+ ]
+}

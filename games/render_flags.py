@@ -17,6 +17,8 @@ FLAGS = {
  'BE': ('BELGIEN', 'v', ['#000000', '#FDDA24', '#EF3340'], '#FDDA24'),
 }
 def hx(c): return tuple(int(c[i:i+2], 16) / 255 for i in (1, 3, 5))
+from common import FLAGS as _F, flag as _cflag
+FLAGS.update(_F)
 CODES = sys.argv[5].split(',') if len(sys.argv) > 5 else ['DE', 'FR']
 TEAM = [(hx(FLAGS[c][3]), FLAGS[c][0]) for c in CODES]
 def flag(ctx, x, y, r, code):
@@ -155,4 +157,5 @@ def main():
     import json
     json.dump({'events': events, 'dur': total / FPS, 'done_t': done_t}, open(out + '.events.json', 'w'))
 
+flag = _cflag
 main()

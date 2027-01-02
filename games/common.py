@@ -13,7 +13,22 @@ FLAGS = {
  'SE': ('SCHWEDEN', 'h', ['#006AA7', '#FECC00', '#006AA7'], '#1E8FE0'),
  'TR': ('TÜRKEI', 'h', ['#E30A17'], '#E30A17'),
  'UA': ('UKRAINE', 'h', ['#0057B7', '#FFD700'], '#2F80ED'),
+ 'IE': ('IRLAND', 'v', ['#169B62', '#FFFFFF', '#FF883E'], '#1DBF5E'),
+ 'RO': ('RUMÄNIEN', 'v', ['#002B7F', '#FCD116', '#CE1126'], '#FCD116'),
+ 'HU': ('UNGARN', 'h', ['#CE2939', '#FFFFFF', '#477050'], '#E04050'),
+ 'BG': ('BULGARIEN', 'h', ['#FFFFFF', '#00966E', '#D62612'], '#19B27F'),
+ 'LT': ('LITAUEN', 'h', ['#FDB913', '#006A44', '#C1272D'], '#FDB913'),
+ 'EE': ('ESTLAND', 'h', ['#0072CE', '#000000', '#FFFFFF'], '#2F8FE8'),
+ 'LU': ('LUXEMBURG', 'h', ['#EA141D', '#FFFFFF', '#51ADDA'], '#51ADDA'),
+ 'DK': ('DÄNEMARK', 'h', ['#C8102E'], '#E8203E'),
+ 'NO': ('NORWEGEN', 'h', ['#BA0C2F'], '#E03050'),
+ 'FI': ('FINNLAND', 'h', ['#FFFFFF'], '#5A8FE0'),
+ 'JP': ('JAPAN', 'h', ['#FFFFFF'], '#FF3355'),
+ 'CZ': ('TSCHECHIEN', 'h', ['#FFFFFF', '#D7141A'], '#2F6FD0'),
+ 'PT': ('PORTUGAL', 'v', ['#006600', '#006600', '#FF0000', '#FF0000', '#FF0000'], '#22AA44'),
+ 'GR': ('GRIECHENLAND', 'h', ['#0D5EAF', '#FFFFFF'] * 4 + ['#0D5EAF'], '#3A86E0'),
 }
+NORDIC = {'DK': ('#FFFFFF', None), 'NO': ('#FFFFFF', '#00205B'), 'FI': ('#002F6C', None), 'SE': ('#FECC00', None)}
 def hx(c): return tuple(int(c[i:i+2], 16) / 255 for i in (1, 3, 5))
 def tcol(code): return hx(FLAGS[code][3])
 def tname(code): return FLAGS[code][0]
@@ -32,8 +47,20 @@ def flag(ctx, x, y, r, code, shine=True):
     if code == 'TR':
         ctx.set_source_rgb(1, 1, 1); ctx.arc(x - r * .15, y, r * .5, 0, 6.29); ctx.fill()
         ctx.set_source_rgb(*hx('#E30A17')); ctx.arc(x - r * .02, y, r * .4, 0, 6.29); ctx.fill()
-    if code == 'SE':
-        ctx.set_source_rgb(*hx('#FECC00')); ctx.rectangle(x - r * .45, y - r, r * .35, 2 * r); ctx.fill()
+    if code in NORDIC:
+        outer, inner = NORDIC[code]
+        for col_, wdt in ((outer, .36), (inner, .18)):
+            if not col_: continue
+            ctx.set_source_rgb(*hx(col_)); ctx.rectangle(x - r * .35 - r * wdt / 2, y - r, r * wdt, 2 * r); ctx.rectangle(x - r, y - r * wdt / 2, 2 * r, r * wdt); ctx.fill()
+    if code == 'JP':
+        ctx.set_source_rgb(*hx('#BC002D')); ctx.arc(x, y, r * .45, 0, 6.29); ctx.fill()
+    if code == 'CZ':
+        ctx.set_source_rgb(*hx('#11457E')); ctx.move_to(x - r, y - r); ctx.line_to(x + r * .1, y); ctx.line_to(x - r, y + r); ctx.close_path(); ctx.fill()
+    if code == 'PT':
+        ctx.set_source_rgb(*hx('#FFE000')); ctx.arc(x - r * .2, y, r * .3, 0, 6.29); ctx.fill()
+    if code == 'GR':
+        ctx.set_source_rgb(*hx('#0D5EAF')); ctx.rectangle(x - r, y - r, r * 1.1, r * 1.1); ctx.fill()
+        ctx.set_source_rgb(1, 1, 1); ctx.rectangle(x - r, y - r + r * .44, r * 1.1, r * .22); ctx.rectangle(x - r + r * .44, y - r, r * .22, r * 1.1); ctx.fill()
     if shine:
         g = cairo.RadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r * 1.1)
         g.add_color_stop_rgba(0, 1, 1, 1, .35); g.add_color_stop_rgba(.6, 1, 1, 1, 0); g.add_color_stop_rgba(1, 0, 0, 0, .35)
