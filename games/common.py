@@ -101,6 +101,11 @@ def _note(f, dur, kind):
     if kind == 'pluck': s = (np.sin(2*np.pi*f*t) + .3*np.sin(4*np.pi*f*t)) * np.exp(-t*12)
     elif kind == 'blip': s = np.sign(np.sin(2*np.pi*f*t)) * .35 * np.exp(-t*30)
     elif kind == 'chime': s = (np.sin(2*np.pi*f*t) + .5*np.sin(3*np.pi*f*t) + .3*np.sin(4*np.pi*f*t)) * np.exp(-t*3)
+    elif kind == 'roar':
+        z = np.random.default_rng(int(f)).standard_normal(n); z = np.convolve(z, np.ones(12) / 12, 'same')
+        s = z * np.minimum(1, t / .25) * np.exp(-np.maximum(0, t - .5) * 2.2) * 2.5
+    elif kind == 'whistle':
+        s = np.sin(2*np.pi*f*t + 3*np.sin(2*np.pi*28*t)) * np.minimum(1, t/.02) * np.minimum(1, (dur - t)/.05) * .6
     else: s = np.random.default_rng(int(f)).standard_normal(n) * np.exp(-t*60)
     s[:min(150, n)] *= np.linspace(0, 1, min(150, n)); return s
 def synth(events, dur, out):
@@ -108,7 +113,7 @@ def synth(events, dur, out):
     n = int(dur * SR) + SR; mix = np.zeros(n)
     for t, kind, midi, g in events:
         f = 440 * 2 ** ((midi - 69) / 12)
-        d = {'pluck': .3, 'blip': .12, 'chime': 1.0, 'click': .03}[kind]
+        d = {'pluck': .3, 'blip': .12, 'chime': 1.0, 'click': .03, 'roar': 2.2, 'whistle': .45}[kind]
         s = _note(f, d, kind) * g; i = int(t * SR); s = s[:max(0, n - i)]; mix[i:i+len(s)] += s
     mix = mix[:int(dur * SR)]; mix = np.tanh(mix * 1.2)
     mix = mix / max(1e-6, np.abs(mix).max()) * .9
